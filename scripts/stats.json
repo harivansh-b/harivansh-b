@@ -5,7 +5,7 @@
   "stats": [
    {
     "label": "Problems solved",
-    "value": "1,700"
+    "value": "1,704"
    },
    {
     "label": "Contest standing",
@@ -52,11 +52,11 @@
    },
    {
     "label": "Medium",
-    "value": 830
+    "value": 832
    },
    {
     "label": "Hard",
-    "value": 217
+    "value": 219
    }
   ],
   "days": {
@@ -395,7 +395,7 @@
    "2026-12-28": 1,
    "2026-12-29": 2,
    "2026-12-30": 2,
-   "2026-12-31": 1
+   "2026-12-31": 9
   }
  },
  "codeforces": {
@@ -404,7 +404,7 @@
   "stats": [
    {
     "label": "Problems solved",
-    "value": "557"
+    "value": "562"
    },
    {
     "label": "Highest rating",
@@ -448,7 +448,7 @@
   "split": [
    {
     "label": "Under 1200",
-    "value": 451
+    "value": 452
    },
    {
     "label": "1200–1599",
@@ -462,7 +462,7 @@
   "days": {}
  },
  "codechef": {
-  "value": "1709",
+  "value": "1710",
   "label": "Rating · 3 star",
   "stats": [
    {
@@ -471,7 +471,7 @@
    },
    {
     "label": "Highest rating",
-    "value": "1709"
+    "value": "1710"
    },
    {
     "label": "Rated contests",
@@ -488,7 +488,7 @@
    1561,
    1661,
    1667,
-   1709
+   1710
   ],
   "split": [],
   "days": {}
@@ -560,20 +560,20 @@
   "days": {}
  },
  "github": {
-  "value": "558",
+  "value": "591",
   "label": "Contributions in the last year",
   "stats": [
    {
     "label": "All-time contributions",
-    "value": "1,021"
+    "value": "1,054"
    },
    {
     "label": "Public repositories",
-    "value": "34"
+    "value": "37"
    },
    {
     "label": "Stars earned",
-    "value": "2"
+    "value": "3"
    },
    {
     "label": "Followers",
@@ -583,24 +583,24 @@
   "history": [],
   "split": [
    {
+    "label": "Python",
+    "value": 6
+   },
+   {
     "label": "JavaScript",
     "value": 6
    },
    {
-    "label": "Python",
-    "value": 5
+    "label": "TypeScript",
+    "value": 6
    },
    {
-    "label": "TypeScript",
-    "value": 4
+    "label": "Dart",
+    "value": 2
    },
    {
     "label": "C",
     "value": 2
-   },
-   {
-    "label": "Dart",
-    "value": 1
    }
   ],
   "days": {
@@ -708,7 +708,7 @@
    "2026-12-28": 8,
    "2026-12-29": 9,
    "2026-12-30": 11,
-   "2026-12-31": 1
+   "2026-12-31": 34
   }
  }
 }
