@@ -1,3 +1,4 @@
+import re
 """Draws the animated README artwork using live coding stats.
 
 Run from the repository root: python scripts/build_art.py
@@ -189,11 +190,10 @@ def awards():
 
 def card(slug, name, tag, c, scene, css='', label=''):
     tags = ''.join(text(48, 236 + i * 42, t, 31, DIM) for i, t in enumerate(tag))
-    save(slug, f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="{name}: {' '.join(tag)}. {label}">
-<defs><radialGradient id="gs"><stop stop-color="{c}" stop-opacity=".3"/><stop offset="1" stop-color="{c}" stop-opacity="0"/></radialGradient><radialGradient id="gl" cx=".78" cy=".5" r=".6"><stop stop-color="{c}" stop-opacity=".24"/><stop offset="1" stop-color="{c}" stop-opacity="0"/></radialGradient>
-<linearGradient id="bd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="reflect"><stop stop-color="#3b4261"/><stop offset=".5" stop-color="{c}"/><stop offset="1" stop-color="#3b4261"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;1200 0" dur="6s" repeatCount="indefinite"/></linearGradient><clipPath id="c"><rect width="1200" height="400" rx="22"/></clipPath></defs>
-<style>{CSS}{DRIFT}{HT}{css}{CALM}</style><g clip-path="url(#c)"><rect width="1200" height="400" fill="#12131d"/><ellipse class="m1" cx="160" cy="20" rx="430" ry="230" fill="url(#gs)"/><rect width="1200" height="400" fill="url(#gl)"/>{halftone(760, 22, 8)}
-{text(46, 172, name, 74, c, SANS, 'start', 800)}{tags}<g transform="translate(610 0)">{scene}</g></g><rect x="1.5" y="1.5" width="1197" height="397" rx="22" fill="none" stroke="url(#bd)" stroke-width="3"/></svg>''')
+    save('card-' + slug, f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="{name}: {' '.join(tag)}. {label}">
+<defs><clipPath id="c"><rect width="1200" height="400" rx="22"/></clipPath></defs>
+<style>{CSS}{HT}{css}{CALM}</style><g clip-path="url(#c)"><rect width="1200" height="400" fill="#12131d"/>{halftone(760, 22, 8)}
+{text(46, 172, name, 74, c, SANS, 'start', 800)}{tags}<g transform="translate(610 0)">{scene}</g></g><rect x="1.5" y="1.5" width="1197" height="397" rx="22" fill="none" stroke="#3b4261" stroke-width="2"/></svg>''')
 
 def node(x, y, label, c, w=130, h=54):
     return f'<rect x="{x-w/2}" y="{y-h/2}" width="{w}" height="{h}" rx="12" fill="#1f2335" stroke="{c}" stroke-width="2"/>' + text(x, y + 7, label, 20, INK, SANS, 'middle', 600)
@@ -204,9 +204,9 @@ def barclays():
     c = '#00aeef'
     s = f'<rect width="1200" height="240" rx="22" fill="#12131d"/><g class="lg"><path transform="translate(56 42) scale(6.5)" fill="{c}" d="{BARCLAYS}"/></g>'
     s += text(258, 104, 'Barclays', 68, '#fff', SANS, 'start', 800) + text(260, 156, 'Software Development Engineer Intern', 38, INK, SANS, 'start', 600) + text(260, 200, 'June to July 2026', 30, DIM)
-    save('barclays', f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-label="Barclays, Software Development Engineer Intern, June to July 2026">
-<defs><linearGradient id="bd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="reflect"><stop stop-color="#3b4261"/><stop offset=".5" stop-color="{c}"/><stop offset="1" stop-color="#3b4261"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;1200 0" dur="6s" repeatCount="indefinite"/></linearGradient></defs>
-<style>{CSS}.lg{{animation:lg 5s ease-in-out infinite}}@keyframes lg{{50%{{transform:translateY(-6px)}}}}{CALM}</style>{s}<rect x="1.5" y="1.5" width="1197" height="237" rx="22" fill="none" stroke="url(#bd)" stroke-width="3"/></svg>''')
+    save('card-barclays', f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-label="Barclays, Software Development Engineer Intern, June to July 2026">
+<defs></defs>
+<style>{CSS}.lg{{animation:lg 5s ease-in-out infinite}}@keyframes lg{{50%{{transform:translateY(-6px)}}}}{CALM}</style>{s}<rect x="1.5" y="1.5" width="1197" height="237" rx="22" fill="none" stroke="#3b4261" stroke-width="2"/></svg>''')
 
 def tinylink():
     bars = ''.join(f'<rect class="gr" style="animation-delay:{i*.09:.2f}s" x="{66+i*48}" y="{350-h}" width="30" height="{h}" rx="5" fill="{BLUE if i % 2 else CYAN}"/>' for i, h in enumerate([40, 62, 54, 88, 76, 110, 98, 134, 150]))
@@ -299,6 +299,18 @@ def eventra():
     card('eventra', 'Eventra', ['Run an event from sign-up', 'to QR check-in'], ORANGE, s, '.tk{animation:tk 6s ease-in-out infinite}@keyframes tk{50%{transform:translateY(-8px)}}.ok{transform-box:fill-box;transform-origin:center;animation:ok 3.6s ease-out infinite}@keyframes ok{0%,40%{transform:scale(.9);opacity:.3}52%{transform:scale(1.08);opacity:1}60%,100%{transform:scale(1);opacity:1}}', 'A ticket QR code is scanned and the guest is checked in')
 
 # ================================================================ divider, footer
+def highlights():
+    D, s = '#12131d', ''
+    for x, c, big, l1, l2 in [(0, BLUE, 'President', 'NetSy, SSN', 'Networks and student research'), (610, ORANGE, 'Winner', 'SSN Datathon 2025', 'First place')]:
+        s += f'<rect x="{x}" width="590" height="214" rx="14" fill="{D}" stroke="#3b4261" stroke-width="2"/>' + text(x + 34, 92, big, 72, c, SANS, 'start', 800) + text(x + 36, 144, l1, 34, '#fff', SANS, 'start', 700) + text(x + 36, 184, l2, 28, INK)
+    rows = [('Deputy Lead, Competitive Programming', 'SSN Coding Club', BLUE), ('Semi-finalist', 'Flipkart GRiD 8.0, 2026', ORANGE),
+            ('Webmaster', 'Computer Society of India', BLUE), ('Regional finalist', 'SAP Hackfest 2025', ORANGE),
+            ('Event Head', 'Association of Computer Engineers', BLUE), ('Placement and Alumni Rep', 'IEEE Computational Intelligence Society', BLUE)]
+    for i, (t, o, c) in enumerate(rows):
+        x, y = 610 * (i % 2), 236 + 132 * (i // 2)
+        s += f'<rect x="{x}" y="{y}" width="590" height="110" rx="14" fill="{D}" stroke="#3b4261" stroke-width="2"/>' + text(x + 34, y + 50, t, 27, c, SANS, 'start', 700) + text(x + 34, y + 88, o, 26, INK)
+    save('highlights', f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 1204 616" role="img" aria-label="Leadership and hackathon results">{s}</svg>''')
+
 def extras():
     save('divider', f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 30" role="presentation"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="600" y1="0" y2="0" spreadMethod="reflect"><stop stop-color="{BLUE}"/><stop offset=".35" stop-color="{CYAN}"/><stop offset=".7" stop-color="{PURPLE}"/><stop offset="1" stop-color="{RED}"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;1200 0" dur="6s" repeatCount="indefinite"/></linearGradient><linearGradient id="f" x1="0" x2="1"><stop stop-color="#000"/><stop offset=".25" stop-color="#fff"/><stop offset=".75" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="m"><rect width="1200" height="30" fill="url(#f)"/></mask></defs><rect y="13" width="1200" height="4" rx="2" fill="url(#g)" mask="url(#m)"/></svg>""")
     def wave(y, h):
@@ -326,6 +338,6 @@ def ratings():
                 f'<circle class="e" cx="{ex:.1f}" cy="{ey:.1f}" r="6" fill="none" stroke="{c}" stroke-width="2"/><circle cx="{ex:.1f}" cy="{ey:.1f}" r="6" fill="#fff"/>')
     save('rating-history', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Contest rating history: {", ".join(alt)}"><style>{css}</style>{out}</svg>')
 
-for f in (header, ratings, leetcode, github, awards, barclays, tinylink, medchain, guardian, nexus, eventra, vitasync, glyphly, scancart, extras):
+for f in (header, ratings, leetcode, github, awards, barclays, tinylink, medchain, guardian, nexus, eventra, vitasync, glyphly, scancart, highlights, extras):
     f()
 print('ok')
