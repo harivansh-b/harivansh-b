@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-label="Harivansh B, software engineer, with a timeline of education, competitive programming, leadership and internship">
+<defs><linearGradient id="n" x1="0" x2="1"><stop stop-color="#c0caf5"/><stop offset="1" stop-color="#7aa2f7"/></linearGradient>
+<pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#2a2e42"/></pattern></defs>
+<style>.b{transform-box:fill-box;transform-origin:left;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}.p{animation:pulse 2.4s ease-in-out infinite}.s{animation:scan 7s linear infinite}@keyframes grow{from{transform:scaleX(0)}}@keyframes pulse{50%{opacity:.35}}@keyframes scan{from{transform:translateX(0)}to{transform:translateX(520px)}}@media(prefers-reduced-motion:reduce){.b,.p,.s{animation:none}}</style>
+<rect width="1200" height="430" rx="18" fill="#1a1b26"/><rect width="1200" height="430" rx="18" fill="url(#g)"/><rect x=".5" y=".5" width="1199" height="429" rx="18" fill="none" stroke="#2f3549"/>
+<circle class="p" cx="66" cy="82" r="6" fill="#9ece6a"/><text x="84" y="88" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="18" fill="#9ece6a">Final-year CSE, class of 2027</text>
+<text x="56" y="178" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="78" font-weight="700" fill="url(#n)">Harivansh B</text>
+<text x="60" y="226" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="28" fill="#c0caf5">Software engineer</text>
+<text x="60" y="264" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="24" fill="#a9b1d6">Backend, distributed systems and AI</text>
+<text x="60" y="336" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="19" fill="#7dcfff">LeetCode Guardian 2147</text>
+<text x="60" y="366" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="19" fill="#bb9af7">ICPC Regionalist 2025, 2026</text>
+<text x="60" y="396" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="19" fill="#ff9e64">Ex SDE Intern, Barclays</text>
+<line x1="685.0" x2="685.0" y1="62" y2="396" stroke="#2f3549"/><text x="685.0" y="50" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="16" fill="#8089b3">2024</text>
+<line x1="815.0" x2="815.0" y1="62" y2="396" stroke="#2f3549"/><text x="815.0" y="50" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="16" fill="#8089b3">2025</text>
+<line x1="945.0" x2="945.0" y1="62" y2="396" stroke="#2f3549"/><text x="945.0" y="50" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="16" fill="#8089b3">2026</text>
+<line x1="1075.0" x2="1075.0" y1="62" y2="396" stroke="#2f3549"/><text x="1075.0" y="50" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="16" fill="#8089b3">2027</text>
+<text x="633" y="86" text-anchor="start" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="17" fill="#c0caf5">B.E. Computer Science, SSN</text><rect class="b" style="animation-delay:0.20s" x="633" y="96" width="494" height="16" rx="4" fill="#7aa2f7"/>
+<text x="672" y="150" text-anchor="start" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="17" fill="#c0caf5">Competitive programming</text><rect class="b" style="animation-delay:0.35s" x="672" y="160" width="403" height="16" rx="4" fill="#bb9af7"/>
+<text x="750" y="214" text-anchor="start" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="17" fill="#c0caf5">Club leadership</text><rect class="b" style="animation-delay:0.50s" x="750" y="224" width="325" height="16" rx="4" fill="#7dcfff"/>
+<text x="815" y="278" text-anchor="start" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="17" fill="#c0caf5">ICPC regionals, 2025 and 2026</text><rect class="b" style="animation-delay:0.65s" x="815" y="288" width="260" height="16" rx="4" fill="#9ece6a"/>
+<text x="1022" y="342" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="17" fill="#c0caf5">SDE Intern, Barclays</text><rect class="b" style="animation-delay:0.80s" x="1000" y="352" width="22" height="16" rx="4" fill="#ff9e64"/>
+<line class="s" x1="620" x2="620" y1="62" y2="396" stroke="#7aa2f7" stroke-opacity=".55" stroke-width="2"/></svg>
