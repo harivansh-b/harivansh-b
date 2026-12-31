@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 404" role="img" aria-label="Glyphly. A handwritten letter becomes a font character.">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.x,.y{transform-box:fill-box;transform-origin:center}.h{transform:scale(0)}
+.f0{animation:f0 8s linear infinite}@keyframes f0{0%,3.75%{transform:scaleX(0)}5%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f1{animation:f1 8s linear infinite}@keyframes f1{0%,5.625%{transform:scaleX(0)}6.875%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f2{animation:f2 8s linear infinite}@keyframes f2{0%,7.5%{transform:scaleX(0)}8.75%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f3{animation:f3 8s linear infinite}@keyframes f3{0%,9.375%{transform:scaleX(0)}10.62%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f4{animation:f4 8s linear infinite}@keyframes f4{0%,11.25%{transform:scaleX(0)}12.5%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f5{animation:f5 8s linear infinite}@keyframes f5{0%,13.12%{transform:scaleX(0)}14.38%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f6{animation:f6 8s linear infinite}@keyframes f6{0%,15%{transform:scaleX(0)}16.25%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f7{animation:f7 8s linear infinite}@keyframes f7{0%,16.88%{transform:scaleX(0)}18.13%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f8{animation:f8 8s linear infinite}@keyframes f8{0%,18.75%{transform:scaleX(0)}20%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f9{animation:f9 8s linear infinite}@keyframes f9{0%,20.62%{transform:scaleX(0)}21.88%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f10{animation:f10 8s linear infinite}@keyframes f10{0%,22.5%{transform:scaleX(0)}23.75%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f11{animation:f11 8s linear infinite}@keyframes f11{0%,24.38%{transform:scaleX(0)}25.62%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f12{animation:f12 8s linear infinite}@keyframes f12{0%,26.25%{transform:scaleX(0)}27.5%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f13{animation:f13 8s linear infinite}@keyframes f13{0%,32.5%{transform:scaleX(0)}33.75%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f14{animation:f14 8s linear infinite}@keyframes f14{0%,42.5%{transform:scaleX(0)}43.75%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1198" height="402" rx="22" fill="#12131d" stroke="#3b4261" stroke-width="2"/>
+<text x="44" y="168" font-size="128" font-weight="800" fill="#e0af68" text-anchor="start">Glyphly</text>
+<text x="50" y="250" font-size="48" font-weight="600" fill="#c0caf5" text-anchor="start">Your handwriting</text>
+<text x="50" y="312" font-size="48" font-weight="600" fill="#c0caf5" text-anchor="start">as a font</text>
+<rect x="716" y="16" width="468" height="372" rx="14" fill="#1a1b26"/>
+<g fill="none" stroke-width="15" stroke-linecap="round">
+<path stroke="#a9b1d6" stroke-opacity=".1" stroke-dasharray=".01 19.99" d="M742 42h420M742 62h420M742 82h420M742 102h420M742 122h420M742 142h420M742 162h420M742 182h420M742 202h420M742 222h420M742 242h420M742 262h420M742 282h420M742 302h420M742 322h420M742 342h420M742 362h420"/>
+<path class="x f0" stroke="#c0caf5" stroke-opacity="1" d="M742 302h.01M742 322h.01"/>
+<path class="x f1" stroke="#c0caf5" stroke-opacity="1" d="M762 222h.01M762 242h.01M762 262h.01M762 282h.01M762 302h.01M762 322h.01"/>
+<path class="x f2" stroke="#c0caf5" stroke-opacity="1" d="M782 142h.01M782 162h.01M782 182h.01M782 202h.01M782 222h.01M782 242h.01M782 262h.01M782 282h.01"/>
+<path class="x f3" stroke="#c0caf5" stroke-opacity="1" d="M802 102h.01M802 122h.01M802 142h.01M802 162h.01M802 182h.01M802 202h.01"/>
+<path class="x f4" stroke="#c0caf5" stroke-opacity="1" d="M822 102h.01M822 122h.01M822 182h.01M822 202h.01"/>
+<path class="x f5" stroke="#c0caf5" stroke-opacity="1" d="M842 62h.01M842 82h.01M842 182h.01M842 202h.01"/>
+<path class="x f6" stroke="#c0caf5" stroke-opacity="1" d="M862 62h.01M862 82h.01M862 182h.01M862 202h.01"/>
+<path class="x f7" stroke="#c0caf5" stroke-opacity="1" d="M882 62h.01M882 82h.01M882 182h.01M882 202h.01"/>
+<path class="x f8" stroke="#c0caf5" stroke-opacity="1" d="M902 62h.01M902 82h.01M902 182h.01M902 202h.01M902 302h.01M902 322h.01"/>
+<path class="x f9" stroke="#c0caf5" stroke-opacity="1" d="M922 62h.01M922 82h.01M922 182h.01M922 202h.01M922 222h.01M922 242h.01M922 262h.01M922 282h.01M922 302h.01M922 322h.01"/>
+<path class="x f10" stroke="#c0caf5" stroke-opacity="1" d="M942 62h.01M942 82h.01M942 142h.01M942 162h.01M942 182h.01M942 202h.01M942 222h.01M942 242h.01M942 262h.01M942 282h.01"/>
+<path class="x f11" stroke="#c0caf5" stroke-opacity="1" d="M962 102h.01M962 122h.01M962 142h.01M962 162h.01M962 182h.01M962 202h.01"/>
+<path class="x f12" stroke="#c0caf5" stroke-opacity="1" d="M982 102h.01M982 122h.01"/>
+<path class="x f13" stroke="#e0af68" stroke-opacity="1" d="M1022 102h.01M1022 122h.01M1022 142h.01M1022 162h.01M1022 182h.01M1022 202h.01M1022 222h.01M1022 242h.01M1022 262h.01M1022 282h.01M1022 302h.01"/>
+<path class="x f13" stroke="#e0af68" stroke-opacity="1" d="M1042 102h.01M1042 302h.01"/>
+<path class="x f13" stroke="#e0af68" stroke-opacity="1" d="M1062 102h.01M1062 302h.01"/>
+<path class="x f13" stroke="#e0af68" stroke-opacity="1" d="M1082 102h.01M1082 302h.01"/>
+<path class="x f13" stroke="#e0af68" stroke-opacity="1" d="M1102 102h.01M1102 302h.01"/>
+<path class="x f13" stroke="#e0af68" stroke-opacity="1" d="M1122 102h.01M1122 302h.01"/>
+<path class="x f13" stroke="#e0af68" stroke-opacity="1" d="M1142 102h.01M1142 122h.01M1142 142h.01M1142 162h.01M1142 182h.01M1142 202h.01M1142 222h.01M1142 242h.01M1142 262h.01M1142 282h.01M1142 302h.01"/>
+<path class="x f14" stroke="#e0af68" stroke-opacity="1" d="M1042 162h.01M1042 182h.01M1042 202h.01M1042 222h.01M1042 242h.01M1042 262h.01"/>
+<path class="x f14" stroke="#e0af68" stroke-opacity="1" d="M1062 142h.01M1062 202h.01"/>
+<path class="x f14" stroke="#e0af68" stroke-opacity="1" d="M1082 142h.01M1082 202h.01"/>
+<path class="x f14" stroke="#e0af68" stroke-opacity="1" d="M1102 142h.01M1102 202h.01"/>
+<path class="x f14" stroke="#e0af68" stroke-opacity="1" d="M1122 162h.01M1122 182h.01M1122 202h.01M1122 222h.01M1122 242h.01M1122 262h.01"/>
+</g>
+</svg>

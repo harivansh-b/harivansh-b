@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 404" role="img" aria-label="MedChain. Hospitals send model updates, an outlier is stopped, the rest are averaged and recorded on a chain.">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.x,.y{transform-box:fill-box;transform-origin:center}.h{transform:scale(0)}
+.f0{animation:f0 8s linear infinite}@keyframes f0{0%,7.5%{transform:scaleX(0)}8.75%{transform:none}11.25%{transform:none}12.5%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f1{animation:f1 8s linear infinite}@keyframes f1{0%,7.5%{transform:scaleY(0)}8.75%{transform:none}11.25%{transform:none}12.5%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f2{animation:f2 8s linear infinite}@keyframes f2{0%,11.25%{transform:scaleX(0)}12.5%{transform:none}15%{transform:none}16.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f3{animation:f3 8s linear infinite}@keyframes f3{0%,11.25%{transform:scaleY(0)}12.5%{transform:none}15%{transform:none}16.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f4{animation:f4 8s linear infinite}@keyframes f4{0%,15%{transform:scaleX(0)}16.25%{transform:none}18.75%{transform:none}20%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f5{animation:f5 8s linear infinite}@keyframes f5{0%,15%{transform:scaleY(0)}16.25%{transform:none}18.75%{transform:none}20%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f6{animation:f6 8s linear infinite}@keyframes f6{0%,18.75%{transform:scaleX(0)}20%{transform:none}22.5%{transform:none}23.75%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f7{animation:f7 8s linear infinite}@keyframes f7{0%,18.75%{transform:scaleY(0)}20%{transform:none}22.5%{transform:none}23.75%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f8{animation:f8 8s linear infinite}@keyframes f8{0%,22.5%{transform:scaleX(0)}23.75%{transform:none}26.25%{transform:none}27.5%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f9{animation:f9 8s linear infinite}@keyframes f9{0%,26.25%{transform:scaleX(0)}27.5%{transform:none}30%{transform:none}31.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f10{animation:f10 8s linear infinite}@keyframes f10{0%,30%{transform:scaleX(0)}31.25%{transform:none}33.75%{transform:none}35%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f11{animation:f11 8s linear infinite}@keyframes f11{0%,33.75%{transform:scaleX(0)}35%{transform:none}37.5%{transform:none}38.75%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f12{animation:f12 8s linear infinite}@keyframes f12{0%,22.5%{transform:scaleY(0)}23.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f13{animation:f13 8s linear infinite}@keyframes f13{0%,38.75%{transform:scaleX(0)}40%{transform:none}95%{transform:none}96.25%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.f14{animation:f14 8s linear infinite}@keyframes f14{0%,47.5%{transform:scaleY(0)}48.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f15{animation:f15 8s linear infinite}@keyframes f15{0%,56.25%{transform:scaleY(0)}57.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f16{animation:f16 8s linear infinite}@keyframes f16{0%,65%{transform:scaleY(0)}66.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1198" height="402" rx="22" fill="#12131d" stroke="#3b4261" stroke-width="2"/>
+<text x="44" y="168" font-size="128" font-weight="800" fill="#bb9af7" text-anchor="start">MedChain</text>
+<text x="50" y="250" font-size="48" font-weight="600" fill="#c0caf5" text-anchor="start">One model, many hospitals,</text>
+<text x="50" y="312" font-size="48" font-weight="600" fill="#c0caf5" text-anchor="start">no shared patient data</text>
+<rect x="716" y="16" width="468" height="372" rx="14" fill="#1a1b26"/>
+<g fill="none" stroke-width="15" stroke-linecap="round">
+<path stroke="#a9b1d6" stroke-opacity=".1" stroke-dasharray=".01 19.99" d="M742 42h420M742 62h420M742 82h420M742 102h420M742 122h420M742 142h420M742 162h420M742 182h420M742 202h420M742 222h420M742 242h420M742 262h420M742 282h420M742 302h420M742 322h420M742 342h420M742 362h420"/>
+<path stroke="#c0caf5" stroke-opacity="1" d="M782 62h.01M762 82h.01M782 82h.01M802 82h.01M782 102h.01M782 142h.01M762 162h.01M782 162h.01M802 162h.01M782 182h.01M782 302h.01M762 322h.01M782 322h.01M802 322h.01M782 342h.01"/>
+<path stroke="#f7768e" stroke-opacity="1" d="M782 222h.01M762 242h.01M782 242h.01M802 242h.01M782 262h.01"/>
+<path stroke="#a9b1d6" stroke-opacity="0.5" d="M922 42h.01M922 62h.01M922 82h.01M922 102h.01M922 122h.01M922 142h.01M922 162h.01M922 182h.01M922 202h.01M922 222h.01M922 242h.01M922 262h.01M922 282h.01M922 302h.01M922 322h.01M922 342h.01M922 362h.01"/>
+<path stroke="#bb9af7" stroke-opacity="1" d="M982 62h.01M1002 62h.01M1022 62h.01M982 82h.01M1002 82h.01M1022 82h.01M982 102h.01M1002 102h.01M1022 102h.01M982 122h.01M1002 122h.01M1022 122h.01M982 142h.01M1002 142h.01M1022 142h.01M982 162h.01M1002 162h.01M1022 162h.01M982 182h.01M1002 182h.01M1022 182h.01M982 202h.01M1002 202h.01M1022 202h.01M982 222h.01M1002 222h.01M1022 222h.01M982 242h.01M1002 242h.01M1022 242h.01M982 262h.01M1002 262h.01M1022 262h.01M982 282h.01M1002 282h.01M1022 282h.01M982 302h.01M1002 302h.01M1022 302h.01M982 322h.01M1002 322h.01M1022 322h.01M982 342h.01M1002 342h.01M1022 342h.01"/>
+<path class="x f0 h" stroke="#9ece6a" stroke-opacity="1" d="M822 82h.01M822 162h.01M822 322h.01"/>
+<path class="y f1 h" stroke="#f7768e" stroke-opacity="1" d="M822 242h.01"/>
+<path class="x f2 h" stroke="#9ece6a" stroke-opacity="1" d="M842 82h.01M842 162h.01M842 322h.01"/>
+<path class="y f3 h" stroke="#f7768e" stroke-opacity="1" d="M842 242h.01"/>
+<path class="x f4 h" stroke="#9ece6a" stroke-opacity="1" d="M862 82h.01M862 162h.01M862 322h.01"/>
+<path class="y f5 h" stroke="#f7768e" stroke-opacity="1" d="M862 242h.01"/>
+<path class="x f6 h" stroke="#9ece6a" stroke-opacity="1" d="M882 82h.01M882 162h.01M882 322h.01"/>
+<path class="y f7 h" stroke="#f7768e" stroke-opacity="1" d="M882 242h.01"/>
+<path class="x f8 h" stroke="#9ece6a" stroke-opacity="1" d="M902 82h.01M902 162h.01M902 322h.01"/>
+<path class="x f9 h" stroke="#9ece6a" stroke-opacity="1" d="M922 82h.01M922 162h.01M922 322h.01"/>
+<path class="x f10 h" stroke="#9ece6a" stroke-opacity="1" d="M942 82h.01M942 162h.01M942 322h.01"/>
+<path class="x f11 h" stroke="#9ece6a" stroke-opacity="1" d="M962 82h.01M962 162h.01M962 322h.01"/>
+<path class="y f12" stroke="#f7768e" stroke-opacity="1" d="M902 242h.01"/>
+<path class="x f13" stroke="#9ece6a" stroke-opacity="1" d="M982 62h.01M982 82h.01M982 102h.01M982 122h.01M982 142h.01M982 162h.01M982 182h.01M982 202h.01M982 222h.01M982 242h.01M982 262h.01M982 282h.01M982 302h.01M982 322h.01M982 342h.01"/>
+<path class="x f13" stroke="#9ece6a" stroke-opacity="1" d="M1002 62h.01M1002 82h.01M1002 102h.01M1002 122h.01M1002 142h.01M1002 162h.01M1002 182h.01M1002 202h.01M1002 222h.01M1002 242h.01M1002 262h.01M1002 282h.01M1002 302h.01M1002 322h.01M1002 342h.01"/>
+<path class="x f13" stroke="#9ece6a" stroke-opacity="1" d="M1022 62h.01M1022 82h.01M1022 102h.01M1022 122h.01M1022 142h.01M1022 162h.01M1022 182h.01M1022 202h.01M1022 222h.01M1022 242h.01M1022 262h.01M1022 282h.01M1022 302h.01M1022 322h.01M1022 342h.01"/>
+<path class="y f14" stroke="#7dcfff" stroke-opacity="1" d="M1082 82h.01M1102 82h.01M1122 82h.01M1142 82h.01"/>
+<path class="y f14" stroke="#7dcfff" stroke-opacity="1" d="M1082 102h.01M1102 102h.01M1122 102h.01M1142 102h.01"/>
+<path class="y f14" stroke="#7dcfff" stroke-opacity="1" d="M1082 122h.01M1102 122h.01M1122 122h.01M1142 122h.01"/>
+<path class="y f15" stroke="#7dcfff" stroke-opacity="1" d="M1102 142h.01M1122 142h.01"/>
+<path class="y f15" stroke="#7dcfff" stroke-opacity="1" d="M1102 162h.01M1122 162h.01"/>
+<path class="y f15" stroke="#7dcfff" stroke-opacity="1" d="M1082 182h.01M1102 182h.01M1122 182h.01M1142 182h.01"/>
+<path class="y f15" stroke="#7dcfff" stroke-opacity="1" d="M1082 202h.01M1102 202h.01M1122 202h.01M1142 202h.01"/>
+<path class="y f15" stroke="#7dcfff" stroke-opacity="1" d="M1082 222h.01M1102 222h.01M1122 222h.01M1142 222h.01"/>
+<path class="y f16" stroke="#7dcfff" stroke-opacity="1" d="M1102 242h.01M1122 242h.01"/>
+<path class="y f16" stroke="#7dcfff" stroke-opacity="1" d="M1102 262h.01M1122 262h.01"/>
+<path class="y f16" stroke="#7dcfff" stroke-opacity="1" d="M1082 282h.01M1102 282h.01M1122 282h.01M1142 282h.01"/>
+<path class="y f16" stroke="#7dcfff" stroke-opacity="1" d="M1082 302h.01M1102 302h.01M1122 302h.01M1142 302h.01"/>
+<path class="y f16" stroke="#7dcfff" stroke-opacity="1" d="M1082 322h.01M1102 322h.01M1122 322h.01M1142 322h.01"/>
+</g>
+</svg>

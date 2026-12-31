@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 404" role="img" aria-label="TinyLink. A long link shrinks to a short one and a click chart fills.">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.x,.y{transform-box:fill-box;transform-origin:center}.h{transform:scale(0)}
+.f0{animation:f0 8s linear infinite}@keyframes f0{0%{transform:none}5%{transform:none}6.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f1{animation:f1 8s linear infinite}@keyframes f1{0%{transform:none}6%{transform:none}7.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f2{animation:f2 8s linear infinite}@keyframes f2{0%{transform:none}7%{transform:none}8.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f3{animation:f3 8s linear infinite}@keyframes f3{0%{transform:none}8%{transform:none}9.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f4{animation:f4 8s linear infinite}@keyframes f4{0%{transform:none}9%{transform:none}10.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f5{animation:f5 8s linear infinite}@keyframes f5{0%{transform:none}10%{transform:none}11.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f6{animation:f6 8s linear infinite}@keyframes f6{0%{transform:none}11%{transform:none}12.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f7{animation:f7 8s linear infinite}@keyframes f7{0%{transform:none}12%{transform:none}13.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f8{animation:f8 8s linear infinite}@keyframes f8{0%{transform:none}13%{transform:none}14.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f9{animation:f9 8s linear infinite}@keyframes f9{0%{transform:none}14%{transform:none}15.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f10{animation:f10 8s linear infinite}@keyframes f10{0%{transform:none}15%{transform:none}16.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f11{animation:f11 8s linear infinite}@keyframes f11{0%{transform:none}16%{transform:none}17.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f12{animation:f12 8s linear infinite}@keyframes f12{0%{transform:none}17%{transform:none}18.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f13{animation:f13 8s linear infinite}@keyframes f13{0%{transform:none}18%{transform:none}19.25%{transform:scaleX(0)}98%{transform:scaleX(0)}100%{transform:none}}
+.f14{animation:f14 8s linear infinite}@keyframes f14{0%,21.25%{transform:scaleY(0)}22.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f15{animation:f15 8s linear infinite}@keyframes f15{0%,26.25%{transform:scaleY(0)}27.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f16{animation:f16 8s linear infinite}@keyframes f16{0%,27.5%{transform:scaleY(0)}28.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f17{animation:f17 8s linear infinite}@keyframes f17{0%,28.75%{transform:scaleY(0)}30%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f18{animation:f18 8s linear infinite}@keyframes f18{0%,30%{transform:scaleY(0)}31.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f19{animation:f19 8s linear infinite}@keyframes f19{0%,31.25%{transform:scaleY(0)}32.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f20{animation:f20 8s linear infinite}@keyframes f20{0%,32.5%{transform:scaleY(0)}33.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f21{animation:f21 8s linear infinite}@keyframes f21{0%,33.75%{transform:scaleY(0)}35%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f22{animation:f22 8s linear infinite}@keyframes f22{0%,35%{transform:scaleY(0)}36.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f23{animation:f23 8s linear infinite}@keyframes f23{0%,36.25%{transform:scaleY(0)}37.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f24{animation:f24 8s linear infinite}@keyframes f24{0%,37.5%{transform:scaleY(0)}38.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f25{animation:f25 8s linear infinite}@keyframes f25{0%,38.75%{transform:scaleY(0)}40%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f26{animation:f26 8s linear infinite}@keyframes f26{0%,40%{transform:scaleY(0)}41.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1198" height="402" rx="22" fill="#12131d" stroke="#3b4261" stroke-width="2"/>
+<text x="44" y="168" font-size="128" font-weight="800" fill="#7aa2f7" text-anchor="start">TinyLink</text>
+<text x="50" y="250" font-size="48" font-weight="600" fill="#c0caf5" text-anchor="start">Short links with</text>
+<text x="50" y="312" font-size="48" font-weight="600" fill="#c0caf5" text-anchor="start">click analytics</text>
+<rect x="716" y="16" width="468" height="372" rx="14" fill="#1a1b26"/>
+<g fill="none" stroke-width="15" stroke-linecap="round">
+<path stroke="#a9b1d6" stroke-opacity=".1" stroke-dasharray=".01 19.99" d="M742 42h420M742 62h420M742 82h420M742 102h420M742 122h420M742 142h420M742 162h420M742 182h420M742 202h420M742 222h420M742 242h420M742 262h420M742 282h420M742 302h420M742 322h420M742 342h420M742 362h420"/>
+<path stroke="#c0caf5" stroke-opacity="1" d="M762 82h.01M782 82h.01M802 82h.01M822 82h.01M842 82h.01M862 82h.01M762 102h.01M782 102h.01M802 102h.01M822 102h.01M842 102h.01M862 102h.01"/>
+<path class="x f0 h" stroke="#c0caf5" stroke-opacity="1" d="M1142 82h.01M1142 102h.01"/>
+<path class="x f1 h" stroke="#c0caf5" stroke-opacity="1" d="M1122 82h.01M1122 102h.01"/>
+<path class="x f2 h" stroke="#c0caf5" stroke-opacity="1" d="M1102 82h.01M1102 102h.01"/>
+<path class="x f3 h" stroke="#c0caf5" stroke-opacity="1" d="M1082 82h.01M1082 102h.01"/>
+<path class="x f4 h" stroke="#c0caf5" stroke-opacity="1" d="M1062 82h.01M1062 102h.01"/>
+<path class="x f5 h" stroke="#c0caf5" stroke-opacity="1" d="M1042 82h.01M1042 102h.01"/>
+<path class="x f6 h" stroke="#c0caf5" stroke-opacity="1" d="M1022 82h.01M1022 102h.01"/>
+<path class="x f7 h" stroke="#c0caf5" stroke-opacity="1" d="M1002 82h.01M1002 102h.01"/>
+<path class="x f8 h" stroke="#c0caf5" stroke-opacity="1" d="M982 82h.01M982 102h.01"/>
+<path class="x f9 h" stroke="#c0caf5" stroke-opacity="1" d="M962 82h.01M962 102h.01"/>
+<path class="x f10 h" stroke="#c0caf5" stroke-opacity="1" d="M942 82h.01M942 102h.01"/>
+<path class="x f11 h" stroke="#c0caf5" stroke-opacity="1" d="M922 82h.01M922 102h.01"/>
+<path class="x f12 h" stroke="#c0caf5" stroke-opacity="1" d="M902 82h.01M902 102h.01"/>
+<path class="x f13 h" stroke="#c0caf5" stroke-opacity="1" d="M882 82h.01M882 102h.01"/>
+<path class="y f14" stroke="#7dcfff" stroke-opacity="1" d="M762 82h.01M782 82h.01M802 82h.01M822 82h.01M842 82h.01M862 82h.01"/>
+<path class="y f14" stroke="#7dcfff" stroke-opacity="1" d="M762 102h.01M782 102h.01M802 102h.01M822 102h.01M842 102h.01M862 102h.01"/>
+<path class="y f15" stroke="#7aa2f7" stroke-opacity="1" d="M762 342h.01M782 342h.01M802 342h.01"/>
+<path class="y f16" stroke="#7aa2f7" stroke-opacity="1" d="M762 322h.01M782 322h.01M802 322h.01"/>
+<path class="y f16" stroke="#7aa2f7" stroke-opacity="1" d="M842 342h.01M862 342h.01M882 342h.01"/>
+<path class="y f17" stroke="#7aa2f7" stroke-opacity="1" d="M842 322h.01M862 322h.01M882 322h.01"/>
+<path class="y f18" stroke="#7aa2f7" stroke-opacity="1" d="M842 302h.01M862 302h.01M882 302h.01"/>
+<path class="y f19" stroke="#7aa2f7" stroke-opacity="1" d="M842 282h.01M862 282h.01M882 282h.01"/>
+<path class="y f17" stroke="#7aa2f7" stroke-opacity="1" d="M922 342h.01M942 342h.01M962 342h.01"/>
+<path class="y f18" stroke="#7aa2f7" stroke-opacity="1" d="M922 322h.01M942 322h.01M962 322h.01"/>
+<path class="y f19" stroke="#7aa2f7" stroke-opacity="1" d="M922 302h.01M942 302h.01M962 302h.01"/>
+<path class="y f18" stroke="#7aa2f7" stroke-opacity="1" d="M1002 342h.01M1022 342h.01M1042 342h.01"/>
+<path class="y f19" stroke="#7aa2f7" stroke-opacity="1" d="M1002 322h.01M1022 322h.01M1042 322h.01"/>
+<path class="y f20" stroke="#7aa2f7" stroke-opacity="1" d="M1002 302h.01M1022 302h.01M1042 302h.01"/>
+<path class="y f21" stroke="#7aa2f7" stroke-opacity="1" d="M1002 282h.01M1022 282h.01M1042 282h.01"/>
+<path class="y f22" stroke="#7aa2f7" stroke-opacity="1" d="M1002 262h.01M1022 262h.01M1042 262h.01"/>
+<path class="y f23" stroke="#7aa2f7" stroke-opacity="1" d="M1002 242h.01M1022 242h.01M1042 242h.01"/>
+<path class="y f19" stroke="#7aa2f7" stroke-opacity="1" d="M1082 342h.01M1102 342h.01M1122 342h.01"/>
+<path class="y f20" stroke="#7aa2f7" stroke-opacity="1" d="M1082 322h.01M1102 322h.01M1122 322h.01"/>
+<path class="y f21" stroke="#7aa2f7" stroke-opacity="1" d="M1082 302h.01M1102 302h.01M1122 302h.01"/>
+<path class="y f22" stroke="#7aa2f7" stroke-opacity="1" d="M1082 282h.01M1102 282h.01M1122 282h.01"/>
+<path class="y f23" stroke="#7aa2f7" stroke-opacity="1" d="M1082 262h.01M1102 262h.01M1122 262h.01"/>
+<path class="y f24" stroke="#7aa2f7" stroke-opacity="1" d="M1082 242h.01M1102 242h.01M1122 242h.01"/>
+<path class="y f25" stroke="#7aa2f7" stroke-opacity="1" d="M1082 222h.01M1102 222h.01M1122 222h.01"/>
+<path class="y f26" stroke="#7aa2f7" stroke-opacity="1" d="M1082 202h.01M1102 202h.01M1122 202h.01"/>
+</g>
+</svg>

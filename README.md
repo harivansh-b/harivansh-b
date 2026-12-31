@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Harivansh B, software engineer: backend, distributed systems and AI. LeetCode Guardian and 3x ICPC Regionalist." />
+<img src="./assets/hero.svg" width="100%" alt="Harivansh B, software engineer. B.E. Computer Science, SSN, 2027. 3x ICPC Regionalist, LeetCode Guardian, Codeforces Specialist, CGPA 9.205 of 10." />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1400&color=7AA2F7&center=true&vCenter=true&width=760&height=46&lines=traced+requests+across+microservices+at+Barclays;stopped+poisoned+updates+in+a+medical+AI+model;took+scam+recall+from+60.0%25+to+86.7%25,+offline;turned+handwriting+into+an+installable+font" alt="Traced requests across microservices at Barclays. Stopped poisoned updates in a medical AI model. Took scam recall from 60.0% to 86.7%, offline. Turned handwriting into an installable font." />
-
-**I build backends you can trace when something breaks.**
+**I build backends you can trace when something breaks.** Graduating in 2027 and open to software engineering roles.
 
 <a href="https://harivansh-b.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1a1b26?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM3YWEyZjciIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIiAvPiA8cGF0aCBkPSJNMTIgMmExNC41IDE0LjUgMCAwIDAgMCAyMCAxNC41IDE0LjUgMCAwIDAgMC0yMCIgLz4gPHBhdGggZD0iTTIgMTJoMjAiIC8%2BIDwvc3ZnPg%3D%3D" width="80" alt="Portfolio" /></a>
 <a href="https://harivansh-b.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-1a1b26?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNiYjlhZjciIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xNSAySDZhMiAyIDAgMCAwLTIgMnYxNmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJWN1oiIC8%2BIDxwYXRoIGQ9Ik0xNCAydjRhMiAyIDAgMCAwIDIgMmg0IiAvPiA8cGF0aCBkPSJNMTAgOUg4IiAvPiA8cGF0aCBkPSJNMTYgMTNIOCIgLz4gPHBhdGggZD0iTTE2IDE3SDgiIC8%2BIDwvc3ZnPg%3D%3D" width="80" alt="Resume" /></a>
@@ -16,8 +14,6 @@
 <img src="https://img.shields.io/github/followers/harivansh-b?label=Followers&style=flat-square&labelColor=1a1b26&color=24283b&logo=github&logoColor=ffffff" width="111" alt="Followers" />
 
 </div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
 
 <details open>
 <summary><h2>About Me</h2></summary>
@@ -50,7 +46,7 @@ I'm looking for a **software engineering role** on a backend or distributed syst
 <details open>
 <summary><h2>Competitive Programming</h2></summary>
 
-<img src="./assets/contest-ratings.svg" width="100%" alt="Contest rating history on LeetCode, Codeforces, CodeChef and AtCoder" />
+<img src="./assets/ratings.svg" width="100%" alt="Contest ratings, tiers, contest counts and history on LeetCode, Codeforces, CodeChef and AtCoder" />
 
 <div align="center">
 
@@ -63,14 +59,14 @@ I'm looking for a **software engineering role** on a backend or distributed syst
 
 </div>
 
-<img src="./assets/leetcode-stats.svg" width="100%" alt="LeetCode problems by difficulty, contest rating and submissions over the last year" />
+<img src="./assets/leetcode.svg" width="100%" alt="LeetCode problems solved by difficulty, contest standing, longest streak and submission days over the last year" />
 
 </details>
 
 <details open>
 <summary><h2>Featured Projects</h2></summary>
 
-<p align="center"><a href="https://med-chain-blue.vercel.app"><img src="./assets/card-medchain.svg" width="80%" alt="MedChain: hospitals send model updates, a poisoned one is stopped, and the rest are recorded on-chain" /></a></p>
+<p align="center"><a href="https://med-chain-blue.vercel.app"><img src="./assets/medchain.svg" width="80%" alt="MedChain: hospitals send model updates, an outlier is stopped, and the rest are averaged and recorded on-chain" /></a></p>
 
 ### MedChain: train on data you're not allowed to see
 
@@ -85,7 +81,9 @@ The interesting problem is trust, because one bad hospital could poison everyone
 
 <img src="https://img.shields.io/badge/FastAPI-1a1b26?style=flat-square&logo=fastapi&logoColor=009688" width="76" alt="FastAPI" /> <img src="https://img.shields.io/badge/React-1a1b26?style=flat-square&logo=react&logoColor=61DAFB" width="65" alt="React" /> <img src="https://img.shields.io/badge/MongoDB-1a1b26?style=flat-square&logo=mongodb&logoColor=47A248" width="89" alt="MongoDB" /> <img src="https://img.shields.io/badge/Solidity-1a1b26?style=flat-square&logo=solidity&logoColor=c0caf5" width="76" alt="Solidity" /> <img src="https://img.shields.io/badge/Azure-1a1b26?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjMDA3OEQ0IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNNDMuOTgzIDQuNjUzYTUuOTExIDUuOTExIDAgMDE1LjYgNC4wMjJsMzUuOTEgMTA2LjM5NmE1LjkxMSA1LjkxMSAwIDAxLTUuNjAzIDcuODAyaDQxLjM4YTUuOTE3IDUuOTE3IDAgMDA0LjgtMi40NjUgNS45MDkgNS45MDkgMCAwMC43OTgtNS4zNEw5MC45NjEgOC42NzJhNS45MSA1LjkxIDAgMDAtNS42MDItNC4wMjJ6bS0xLjMzNi40NzhhNS45MiA1LjkyIDAgMDAtNS42MSA0LjAyOUwxLjEzMiAxMTUuNTVhNS45MSA1LjkxIDAgMDA1LjYgNy44aDI4Ljg5M2MxLjIzOSAwIDIuNDQ2LS40MSAzLjQ1Mi0xLjExM2E1LjkyMyA1LjkyMyAwIDAwMi4xNTctMi45MTZsNy4wMTktMjAuNzEtMTMuNDExLTEyLjg1N2MtLjI0Ni0uMjczLTEuMzUzLTIuMjc0LS4zNjktNC4wMDIgMS4xMDgtMS42NTkgMi45NTUtMS42NTkgMi45NTUtMS42NTloMTcuMjg1bDkuMDc0LTI2LjE0NUw0OC4yNzQgOC4zMjFjLS4wNDItLjIwNS0uOTE0LTEuMzY1LTIuMjgxLTIuMjgtMS4zNy0uOTE1LTMuMzQ1LS45MDktMy4zNDUtLjkwOXptLTQuODggNzUuNzRhMi43MjQgMi43MjQgMCAwMC0xLjg2IDQuNzE4bDM3LjgzIDM1LjMxYzEuMTAxIDEuMDMgMi41MDIgMS42MzEgNC4wMDcgMS42MzEgMCAwIDEuMjgyLjA2OCAyLjA1NS0uMDMzIDEuODE3LS4yNzMgMy41MjUtMS43NjggNC4wOS0yLjM5IDEuNDU3LTEuOTM5Ljc5NC00Ljk1Ljc5NC00Ljk1bC0xMS40NS0zNC4yOHoiLz48L3N2Zz4%3D" width="65" alt="Azure" /> <img src="https://img.shields.io/badge/Docker-1a1b26?style=flat-square&logo=docker&logoColor=2496ED" width="74" alt="Docker" />
 
+- **Problem:** a shared model usually needs shared data, and patient data cannot be shared
 - **Architecture:** hospitals train locally, FastAPI verifies and aggregates, Solidity contracts keep the audit trail
+- **Features:** joint training, contribution records, reputation scores, invite-only membership
 - **Scale:** weights live in blob storage, only hashes and metadata go on-chain
 - **Security:** raw-data payloads rejected, invite-only access, role-based permissions
 - **Hard part:** spotting bad updates with a validation gate and median/MAD outlier screening
@@ -93,7 +91,7 @@ The interesting problem is trust, because one bad hospital could poison everyone
 
 </details>
 
-<p align="center"><a href="https://github.com/harivansh-b/ARM-Hackathon"><img src="./assets/card-guardian.svg" width="80%" alt="Guardian: a scanner checks messages and marks one as a scam" /></a></p>
+<p align="center"><a href="https://github.com/harivansh-b/ARM-Hackathon"><img src="./assets/guardian.svg" width="80%" alt="Guardian: a scanner crosses three messages and marks one as a scam" /></a></p>
 
 ### Guardian: scam detection that works with the internet off
 
@@ -108,7 +106,9 @@ A local Llama model explains each verdict but is never allowed to make one. Fixe
 
 <img src="https://img.shields.io/badge/Python-1a1b26?style=flat-square&logo=python&logoColor=3776AB" width="74" alt="Python" /> <img src="https://img.shields.io/badge/Llama-1a1b26?style=flat-square&logo=meta&logoColor=4a9bff" width="67" alt="Llama" /> <img src="https://img.shields.io/badge/Docker-1a1b26?style=flat-square&logo=docker&logoColor=2496ED" width="74" alt="Docker" /> <img src="https://img.shields.io/badge/ARM64-1a1b26?style=flat-square&logo=arm&logoColor=0091BD" width="74" alt="ARM64" /> <img src="https://img.shields.io/badge/Linux-1a1b26?style=flat-square&logo=linux&logoColor=FCC624" width="63" alt="Linux" />
 
+- **Problem:** catch scams and network threats on the device, offline, in more than one language
 - **Architecture:** separate SMS and network pipelines behind one local web interface and CLI
+- **Features:** SMS scam detection, network threat detection, plain-language explanations
 - **Scale:** independent detectors, so new ones plug in without interface changes
 - **Security:** fixed detectors decide the verdict, the LLM can only explain it
 - **Hard part:** raising recall with multilingual augmentation
@@ -116,7 +116,7 @@ A local Llama model explains each verdict but is never allowed to make one. Fixe
 
 </details>
 
-<p align="center"><a href="https://tinylink-plum-psi.vercel.app"><img src="./assets/card-tinylink.svg" width="80%" alt="TinyLink: a long address collapses into a short link and clicks turn into a chart" /></a></p>
+<p align="center"><a href="https://tinylink-plum-psi.vercel.app"><img src="./assets/tinylink.svg" width="80%" alt="TinyLink: a long link shrinks to a short one and a click chart fills" /></a></p>
 
 ### TinyLink: a URL shortener, taken seriously
 
@@ -131,7 +131,9 @@ It takes real plans through Razorpay, and an upgrade only happens after the serv
 
 <img src="https://img.shields.io/badge/FastAPI-1a1b26?style=flat-square&logo=fastapi&logoColor=009688" width="76" alt="FastAPI" /> <img src="https://img.shields.io/badge/GraphQL-1a1b26?style=flat-square&logo=graphql&logoColor=E10098" width="85" alt="GraphQL" /> <img src="https://img.shields.io/badge/PostgreSQL-1a1b26?style=flat-square&logo=postgresql&logoColor=7c9cf5" width="100" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Redis-1a1b26?style=flat-square&logo=redis&logoColor=FF4438" width="63" alt="Redis" /> <img src="https://img.shields.io/badge/React-1a1b26?style=flat-square&logo=react&logoColor=61DAFB" width="65" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-1a1b26?style=flat-square&logo=typescript&logoColor=3178C6" width="96" alt="TypeScript" /> <img src="https://img.shields.io/badge/Clerk-1a1b26?style=flat-square&logo=clerk&logoColor=9b83ff" width="63" alt="Clerk" /> <img src="https://img.shields.io/badge/Razorpay-1a1b26?style=flat-square&logo=razorpay&logoColor=5b9bff" width="87" alt="Razorpay" />
 
+- **Problem:** redirects must stay quick while the same product runs a dashboard and takes payments
 - **Architecture:** React client, FastAPI service, GraphQL for the dashboard, REST for redirects and payments
+- **Features:** custom aliases, QR codes, link expiry, click analytics, paid plans
 - **Scale:** Redis caching, rate limiting and PgBouncer connection pooling
 - **Security:** JWKS-based JWT checks, HMAC-SHA256 payment signatures, signed webhooks
 - **Hard part:** keeping redirects quick while enforcing limits and recording every click
@@ -139,7 +141,7 @@ It takes real plans through Razorpay, and an upgrade only happens after the serv
 
 </details>
 
-<p align="center"><a href="https://github.com/harivansh-b/Glyphly"><img src="./assets/card-glyphly.svg" width="80%" alt="Glyphly: a handwritten letter is traced into curves and becomes a font" /></a></p>
+<p align="center"><a href="https://github.com/harivansh-b/Glyphly"><img src="./assets/glyphly.svg" width="80%" alt="Glyphly: a handwritten letter becomes a font character" /></a></p>
 
 ### Glyphly: your handwriting, as a font
 
@@ -152,7 +154,9 @@ Photograph your alphabet and get back a TTF you can install. OpenCV finds each l
 
 <img src="https://img.shields.io/badge/Next.js-1a1b26?style=flat-square&logo=nextdotjs&logoColor=ffffff" width="74" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-1a1b26?style=flat-square&logo=typescript&logoColor=3178C6" width="96" alt="TypeScript" /> <img src="https://img.shields.io/badge/Python-1a1b26?style=flat-square&logo=python&logoColor=3776AB" width="74" alt="Python" /> <img src="https://img.shields.io/badge/OpenCV-1a1b26?style=flat-square&logo=opencv&logoColor=9d8bff" width="80" alt="OpenCV" /> <img src="https://img.shields.io/badge/fontTools-1a1b26?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNlMGFmNjgiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwb2x5bGluZSBwb2ludHM9IjQgNyA0IDQgMjAgNCAyMCA3IiAvPiA8bGluZSB4MT0iOSIgeDI9IjE1IiB5MT0iMjAiIHkyPSIyMCIgLz4gPGxpbmUgeDE9IjEyIiB4Mj0iMTIiIHkxPSI0IiB5Mj0iMjAiIC8%2BIDwvc3ZnPg%3D%3D" width="87" alt="fontTools" />
 
+- **Problem:** a photo of handwriting is pixels, and a font needs clean outlines
 - **Architecture:** Next.js validates requests and passes them to one long-running Python worker
+- **Features:** photo in, installable TTF out
 - **Scale:** the worker stays warm, so requests skip startup
 - **Security:** no third-party calls, and nothing is stored
 - **Hard part:** tracing uneven handwriting into clean Bezier curves
@@ -160,7 +164,7 @@ Photograph your alphabet and get back a TTF you can install. OpenCV finds each l
 
 </details>
 
-<p align="center"><a href="https://eventra-wheat-omega.vercel.app"><img src="./assets/card-eventra.svg" width="80%" alt="Eventra: a ticket QR code is scanned and the guest is checked in" /></a></p>
+<p align="center"><a href="https://eventra-wheat-omega.vercel.app"><img src="./assets/eventra.svg" width="80%" alt="Eventra: a QR pass is accepted once and refused the second time" /></a></p>
 
 ### Eventra: events from sign-up to check-in
 
@@ -173,7 +177,9 @@ Eventra runs an event from sign-up to QR check-in, and refuses a pass that's alr
 
 <img src="https://img.shields.io/badge/Spring_Boot-1a1b26?style=flat-square&logo=springboot&logoColor=6DB33F" width="102" alt="Spring Boot" /> <img src="https://img.shields.io/badge/Java-1a1b26?style=flat-square&logo=openjdk&logoColor=ED8B00" width="58" alt="Java" /> <img src="https://img.shields.io/badge/Vue.js-1a1b26?style=flat-square&logo=vuedotjs&logoColor=4FC08D" width="69" alt="Vue.js" /> <img src="https://img.shields.io/badge/PostgreSQL-1a1b26?style=flat-square&logo=postgresql&logoColor=7c9cf5" width="100" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Docker-1a1b26?style=flat-square&logo=docker&logoColor=2496ED" width="74" alt="Docker" />
 
+- **Problem:** sign-up, payment, passes and entry should live in one place
 - **Architecture:** Vue.js client, Spring Boot REST API, PostgreSQL through JPA
+- **Features:** email passes, payments, QR check-in, organizer insights
 - **Scale:** pooled database connections and cached prepared statements
 - **Security:** Spring Security with JWT and BCrypt-hashed passwords
 - **Hard part:** one pass per guest, so a second scan is refused
@@ -181,7 +187,7 @@ Eventra runs an event from sign-up to QR check-in, and refuses a pass that's alr
 
 </details>
 
-<p align="center"><a href="https://nexus-finance-olive.vercel.app"><img src="./assets/card-nexus.svg" width="80%" alt="Nexus Finance: a portfolio line climbs beside buy, sell and watch actions" /></a></p>
+<p align="center"><a href="https://nexus-finance-olive.vercel.app"><img src="./assets/nexus.svg" width="80%" alt="Nexus Finance: a price line climbs one step at a time" /></a></p>
 
 ### Nexus Finance: practice trading at live prices
 
@@ -194,7 +200,9 @@ Nexus Finance is a practice crypto desk at live prices. If Redis goes down, it c
 
 <img src="https://img.shields.io/badge/React-1a1b26?style=flat-square&logo=react&logoColor=61DAFB" width="65" alt="React" /> <img src="https://img.shields.io/badge/Express.js-1a1b26?style=flat-square&logo=express&logoColor=ffffff" width="94" alt="Express.js" /> <img src="https://img.shields.io/badge/MongoDB-1a1b26?style=flat-square&logo=mongodb&logoColor=47A248" width="89" alt="MongoDB" /> <img src="https://img.shields.io/badge/Redis-1a1b26?style=flat-square&logo=redis&logoColor=FF4438" width="63" alt="Redis" />
 
+- **Problem:** practise trading at real prices without real money
 - **Architecture:** React client, Express API, MongoDB for portfolios and transactions
+- **Features:** live prices, practice trades, portfolio, watchlist, AI chat assistant
 - **Scale:** Redis caches market data, and the app keeps working if the cache is down
 - **Security:** JWT sessions and separate rate limits for login, trades, payments and chat
 - **Hard part:** converting INR deposits into a USD balance at the current exchange rate
@@ -202,7 +210,7 @@ Nexus Finance is a practice crypto desk at live prices. If Redis goes down, it c
 
 </details>
 
-<p align="center"><a href="https://github.com/harivansh-b/VitaSync"><img src="./assets/card-vitasync.svg" width="80%" alt="VitaSync: a heartbeat line runs while daily doses are ticked off" /></a></p>
+<p align="center"><a href="https://github.com/harivansh-b/VitaSync"><img src="./assets/vitasync.svg" width="80%" alt="VitaSync: a heartbeat runs while three doses are ticked off" /></a></p>
 
 ### VitaSync: a family's health in one app
 
@@ -215,7 +223,9 @@ VitaSync keeps a family's medicines, visits and bills together, with a voice ass
 
 <img src="https://img.shields.io/badge/Expo-1a1b26?style=flat-square&logo=expo&logoColor=ffffff" width="60" alt="Expo" /> <img src="https://img.shields.io/badge/TypeScript-1a1b26?style=flat-square&logo=typescript&logoColor=3178C6" width="96" alt="TypeScript" /> <img src="https://img.shields.io/badge/FastAPI-1a1b26?style=flat-square&logo=fastapi&logoColor=009688" width="76" alt="FastAPI" /> <img src="https://img.shields.io/badge/MongoDB-1a1b26?style=flat-square&logo=mongodb&logoColor=47A248" width="89" alt="MongoDB" /> <img src="https://img.shields.io/badge/Groq-1a1b26?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNGNTUwMzYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgeD0iNCIgeT0iNCIgcng9IjIiIC8%2BIDxyZWN0IHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHg9IjkiIHk9IjkiIHJ4PSIxIiAvPiA8cGF0aCBkPSJNMTUgMnYyIiAvPiA8cGF0aCBkPSJNMTUgMjB2MiIgLz4gPHBhdGggZD0iTTIgMTVoMiIgLz4gPHBhdGggZD0iTTIgOWgyIiAvPiA8cGF0aCBkPSJNMjAgMTVoMiIgLz4gPHBhdGggZD0iTTIwIDloMiIgLz4gPHBhdGggZD0iTTkgMnYyIiAvPiA8cGF0aCBkPSJNOSAyMHYyIiAvPiA8L3N2Zz4%3D" width="60" alt="Groq" />
 
+- **Problem:** a family's medicines, visits and bills are hard to track in separate places
 - **Architecture:** one Expo codebase for Android, iOS and web, with FastAPI and MongoDB
+- **Features:** medicines, visits, bills, voice assistant in seven languages, optional sharing
 - **Scale:** external services sit behind interfaces and can be swapped or turned off
 - **Security:** sharing is off by default, with full data export and deletion
 - **Hard part:** fixed rules decide symptom urgency, so the AI model never does
@@ -223,7 +233,7 @@ VitaSync keeps a family's medicines, visits and bills together, with a voice ass
 
 </details>
 
-<p align="center"><a href="https://harivansh-b.github.io/ScanCart-AI/"><img src="./assets/card-scancart.svg" width="80%" alt="ScanCart AI: a price tag is scanned and items add up on a live bill" /></a></p>
+<p align="center"><a href="https://harivansh-b.github.io/ScanCart-AI/"><img src="./assets/scancart.svg" width="80%" alt="ScanCart AI: a price tag is scanned and lines add up on a bill" /></a></p>
 
 ### ScanCart AI: know the bill before checkout
 
@@ -236,7 +246,9 @@ ScanCart AI adds up your shopping from photos of price tags, and works without a
 
 <img src="https://img.shields.io/badge/Flutter-1a1b26?style=flat-square&logo=flutter&logoColor=54C5F8" width="72" alt="Flutter" /> <img src="https://img.shields.io/badge/Go-1a1b26?style=flat-square&logo=go&logoColor=00ADD8" width="47" alt="Go" /> <img src="https://img.shields.io/badge/SQLite-1a1b26?style=flat-square&logo=sqlite&logoColor=5fb3e0" width="72" alt="SQLite" /> <img src="https://img.shields.io/badge/ML_Kit-1a1b26?style=flat-square&logo=google&logoColor=4285F4" width="69" alt="ML Kit" />
 
+- **Problem:** know the total before checkout, even with no signal
 - **Architecture:** offline-first Flutter app with an optional Go server for sync
+- **Features:** price-tag scanning, running total, offline use, sync
 - **Scale:** core features run on the device, the server only syncs
 - **Security:** photos deleted after review, only hashed device tokens stored
 - **Hard part:** versioned sync that never silently overwrites a newer copy
@@ -285,14 +297,14 @@ ScanCart AI adds up your shopping from photos of price tags, and works without a
 <details open>
 <summary><h2>Professional Experience</h2></summary>
 
-<p align="center"><img src="./assets/roles.svg" width="80%" alt="President, NetSy at SSN. Deputy Lead for Competitive Programming, SSN Coding Club. Webmaster, Computer Society of India. Event Head, Association of Computer Engineers. Student Placement and Alumni Representative, IEEE Computational Intelligence Society." /></p>
+<p align="center"><img src="./assets/leadership.svg" width="80%" alt="President, NetSy at SSN. Deputy Lead for Competitive Programming, SSN Coding Club. Webmaster, Computer Society of India. Event Head, Association of Computer Engineers. Student Placement and Alumni Representative, IEEE Computational Intelligence Society." /></p>
 
 </details>
 
 <details open>
 <summary><h2>Achievements</h2></summary>
 
-<p align="center"><img src="./assets/awards-grid.svg" width="80%" alt="3x ICPC Regionalist: Chennai 2026, Chennai 2025 and Amritapuri 2025. 3x CSE Gold Medalist at SSN: semesters 3, 4 and 5. Winner, SSN Datathon 2025. Semi-finalist, Flipkart GRiD 8.0, 2026. Regional finalist, SAP Hackfest 2025." /></p>
+<p align="center"><img src="./assets/awards.svg" width="80%" alt="3x ICPC Regionalist: Chennai 2026, Chennai 2025 and Amritapuri 2025. 3x CSE Gold Medalist at SSN: semesters 3, 4 and 5. Winner, SSN Datathon 2025. Semi-finalist, Flipkart GRiD 8.0, 2026. Regional finalist, SAP Hackfest 2025." /></p>
 
 </details>
 
@@ -301,7 +313,7 @@ ScanCart AI adds up your shopping from photos of price tags, and works without a
 
 <div align="center">
 
-<img src="./assets/github-activity.svg" width="98%" alt="GitHub contributions by week over the last year" />
+<img src="./assets/github.svg" width="98%" alt="GitHub contributions by week over the last year" />
 
 <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="98%" alt="3D contribution heatmap" />
 
@@ -362,4 +374,4 @@ ScanCart AI adds up your shopping from photos of price tags, and works without a
 
 </details>
 
-<img src="./assets/footer.svg" width="100%" alt="Anyone can make it work once. Engineering is making it work every time." />
+<img src="./assets/quote.svg" width="100%" alt="Anyone can make it work once. Engineering is making it work every time." />

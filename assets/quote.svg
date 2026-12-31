@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-label="Anyone can make it work once. Engineering is making it work every time.">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.x,.y{transform-box:fill-box;transform-origin:center}.h{transform:scale(0)}
+.f0{animation:f0 8s linear infinite}@keyframes f0{0%,2.5%{transform:scaleY(0)}3.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f1{animation:f1 8s linear infinite}@keyframes f1{0%,3.75%{transform:scaleY(0)}5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f2{animation:f2 8s linear infinite}@keyframes f2{0%,5%{transform:scaleY(0)}6.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f3{animation:f3 8s linear infinite}@keyframes f3{0%,6.25%{transform:scaleY(0)}7.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f4{animation:f4 8s linear infinite}@keyframes f4{0%,7.5%{transform:scaleY(0)}8.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f5{animation:f5 8s linear infinite}@keyframes f5{0%,8.75%{transform:scaleY(0)}10%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f6{animation:f6 8s linear infinite}@keyframes f6{0%,10%{transform:scaleY(0)}11.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f7{animation:f7 8s linear infinite}@keyframes f7{0%,11.25%{transform:scaleY(0)}12.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f8{animation:f8 8s linear infinite}@keyframes f8{0%,12.5%{transform:scaleY(0)}13.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f9{animation:f9 8s linear infinite}@keyframes f9{0%,13.75%{transform:scaleY(0)}15%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f10{animation:f10 8s linear infinite}@keyframes f10{0%,15%{transform:scaleY(0)}16.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f11{animation:f11 8s linear infinite}@keyframes f11{0%,16.25%{transform:scaleY(0)}17.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f12{animation:f12 8s linear infinite}@keyframes f12{0%,17.5%{transform:scaleY(0)}18.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f13{animation:f13 8s linear infinite}@keyframes f13{0%,18.75%{transform:scaleY(0)}20%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f14{animation:f14 8s linear infinite}@keyframes f14{0%,20%{transform:scaleY(0)}21.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f15{animation:f15 8s linear infinite}@keyframes f15{0%,21.25%{transform:scaleY(0)}22.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f16{animation:f16 8s linear infinite}@keyframes f16{0%,22.5%{transform:scaleY(0)}23.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f17{animation:f17 8s linear infinite}@keyframes f17{0%,23.75%{transform:scaleY(0)}25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f18{animation:f18 8s linear infinite}@keyframes f18{0%,25%{transform:scaleY(0)}26.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f19{animation:f19 8s linear infinite}@keyframes f19{0%,26.25%{transform:scaleY(0)}27.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f20{animation:f20 8s linear infinite}@keyframes f20{0%,27.5%{transform:scaleY(0)}28.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f21{animation:f21 8s linear infinite}@keyframes f21{0%,28.75%{transform:scaleY(0)}30%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f22{animation:f22 8s linear infinite}@keyframes f22{0%,30%{transform:scaleY(0)}31.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f23{animation:f23 8s linear infinite}@keyframes f23{0%,31.25%{transform:scaleY(0)}32.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f24{animation:f24 8s linear infinite}@keyframes f24{0%,32.5%{transform:scaleY(0)}33.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f25{animation:f25 8s linear infinite}@keyframes f25{0%,33.75%{transform:scaleY(0)}35%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f26{animation:f26 8s linear infinite}@keyframes f26{0%,35%{transform:scaleY(0)}36.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f27{animation:f27 8s linear infinite}@keyframes f27{0%,36.25%{transform:scaleY(0)}37.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f28{animation:f28 8s linear infinite}@keyframes f28{0%,37.5%{transform:scaleY(0)}38.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f29{animation:f29 8s linear infinite}@keyframes f29{0%,38.75%{transform:scaleY(0)}40%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f30{animation:f30 8s linear infinite}@keyframes f30{0%,40%{transform:scaleY(0)}41.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f31{animation:f31 8s linear infinite}@keyframes f31{0%,41.25%{transform:scaleY(0)}42.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f32{animation:f32 8s linear infinite}@keyframes f32{0%,42.5%{transform:scaleY(0)}43.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f33{animation:f33 8s linear infinite}@keyframes f33{0%,43.75%{transform:scaleY(0)}45%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f34{animation:f34 8s linear infinite}@keyframes f34{0%,45%{transform:scaleY(0)}46.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f35{animation:f35 8s linear infinite}@keyframes f35{0%,46.25%{transform:scaleY(0)}47.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f36{animation:f36 8s linear infinite}@keyframes f36{0%,47.5%{transform:scaleY(0)}48.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f37{animation:f37 8s linear infinite}@keyframes f37{0%,48.75%{transform:scaleY(0)}50%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f38{animation:f38 8s linear infinite}@keyframes f38{0%,50%{transform:scaleY(0)}51.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f39{animation:f39 8s linear infinite}@keyframes f39{0%,51.25%{transform:scaleY(0)}52.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f40{animation:f40 8s linear infinite}@keyframes f40{0%,52.5%{transform:scaleY(0)}53.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f41{animation:f41 8s linear infinite}@keyframes f41{0%,53.75%{transform:scaleY(0)}55%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f42{animation:f42 8s linear infinite}@keyframes f42{0%,55%{transform:scaleY(0)}56.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f43{animation:f43 8s linear infinite}@keyframes f43{0%,56.25%{transform:scaleY(0)}57.5%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f44{animation:f44 8s linear infinite}@keyframes f44{0%,57.5%{transform:scaleY(0)}58.75%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f45{animation:f45 8s linear infinite}@keyframes f45{0%,58.75%{transform:scaleY(0)}60%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+.f46{animation:f46 8s linear infinite}@keyframes f46{0%,60%{transform:scaleY(0)}61.25%{transform:none}95%{transform:none}96.25%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1198" height="238" rx="22" fill="#12131d" stroke="#3b4261" stroke-width="2"/>
+<text x="600" y="76" font-size="46" font-weight="600" fill="#a9b1d6" text-anchor="middle">Anyone can make it work once.</text>
+<text x="600" y="142" font-size="50" font-weight="700" fill="#fff" text-anchor="middle">Engineering is making it work every time.</text>
+<g fill="none" stroke-width="13" stroke-linecap="round">
+<path stroke="#a9b1d6" stroke-opacity="0.1" d="M48 194h.01M72 194h.01M96 194h.01M120 194h.01M144 194h.01M168 194h.01M192 194h.01M216 194h.01M240 194h.01M264 194h.01M288 194h.01M312 194h.01M336 194h.01M360 194h.01M384 194h.01M408 194h.01M432 194h.01M456 194h.01M480 194h.01M504 194h.01M528 194h.01M552 194h.01M576 194h.01M600 194h.01M624 194h.01M648 194h.01M672 194h.01M696 194h.01M720 194h.01M744 194h.01M768 194h.01M792 194h.01M816 194h.01M840 194h.01M864 194h.01M888 194h.01M912 194h.01M936 194h.01M960 194h.01M984 194h.01M1008 194h.01M1032 194h.01M1056 194h.01M1080 194h.01M1104 194h.01M1128 194h.01M1152 194h.01"/>
+<path class="y f0" stroke="#9ece6a" stroke-opacity="1" d="M48 194h.01"/>
+<path class="y f1" stroke="#9ece6a" stroke-opacity="1" d="M72 194h.01"/>
+<path class="y f2" stroke="#9ece6a" stroke-opacity="1" d="M96 194h.01"/>
+<path class="y f3" stroke="#9ece6a" stroke-opacity="1" d="M120 194h.01"/>
+<path class="y f4" stroke="#9ece6a" stroke-opacity="1" d="M144 194h.01"/>
+<path class="y f5" stroke="#9ece6a" stroke-opacity="1" d="M168 194h.01"/>
+<path class="y f6" stroke="#9ece6a" stroke-opacity="1" d="M192 194h.01"/>
+<path class="y f7" stroke="#9ece6a" stroke-opacity="1" d="M216 194h.01"/>
+<path class="y f8" stroke="#9ece6a" stroke-opacity="1" d="M240 194h.01"/>
+<path class="y f9" stroke="#9ece6a" stroke-opacity="1" d="M264 194h.01"/>
+<path class="y f10" stroke="#9ece6a" stroke-opacity="1" d="M288 194h.01"/>
+<path class="y f11" stroke="#9ece6a" stroke-opacity="1" d="M312 194h.01"/>
+<path class="y f12" stroke="#9ece6a" stroke-opacity="1" d="M336 194h.01"/>
+<path class="y f13" stroke="#9ece6a" stroke-opacity="1" d="M360 194h.01"/>
+<path class="y f14" stroke="#9ece6a" stroke-opacity="1" d="M384 194h.01"/>
+<path class="y f15" stroke="#9ece6a" stroke-opacity="1" d="M408 194h.01"/>
+<path class="y f16" stroke="#9ece6a" stroke-opacity="1" d="M432 194h.01"/>
+<path class="y f17" stroke="#9ece6a" stroke-opacity="1" d="M456 194h.01"/>
+<path class="y f18" stroke="#9ece6a" stroke-opacity="1" d="M480 194h.01"/>
+<path class="y f19" stroke="#9ece6a" stroke-opacity="1" d="M504 194h.01"/>
+<path class="y f20" stroke="#9ece6a" stroke-opacity="1" d="M528 194h.01"/>
+<path class="y f21" stroke="#9ece6a" stroke-opacity="1" d="M552 194h.01"/>
+<path class="y f22" stroke="#9ece6a" stroke-opacity="1" d="M576 194h.01"/>
+<path class="y f23" stroke="#9ece6a" stroke-opacity="1" d="M600 194h.01"/>
+<path class="y f24" stroke="#9ece6a" stroke-opacity="1" d="M624 194h.01"/>
+<path class="y f25" stroke="#9ece6a" stroke-opacity="1" d="M648 194h.01"/>
+<path class="y f26" stroke="#9ece6a" stroke-opacity="1" d="M672 194h.01"/>
+<path class="y f27" stroke="#9ece6a" stroke-opacity="1" d="M696 194h.01"/>
+<path class="y f28" stroke="#9ece6a" stroke-opacity="1" d="M720 194h.01"/>
+<path class="y f29" stroke="#9ece6a" stroke-opacity="1" d="M744 194h.01"/>
+<path class="y f30" stroke="#9ece6a" stroke-opacity="1" d="M768 194h.01"/>
+<path class="y f31" stroke="#9ece6a" stroke-opacity="1" d="M792 194h.01"/>
+<path class="y f32" stroke="#9ece6a" stroke-opacity="1" d="M816 194h.01"/>
+<path class="y f33" stroke="#9ece6a" stroke-opacity="1" d="M840 194h.01"/>
+<path class="y f34" stroke="#9ece6a" stroke-opacity="1" d="M864 194h.01"/>
+<path class="y f35" stroke="#9ece6a" stroke-opacity="1" d="M888 194h.01"/>
+<path class="y f36" stroke="#9ece6a" stroke-opacity="1" d="M912 194h.01"/>
+<path class="y f37" stroke="#9ece6a" stroke-opacity="1" d="M936 194h.01"/>
+<path class="y f38" stroke="#9ece6a" stroke-opacity="1" d="M960 194h.01"/>
+<path class="y f39" stroke="#9ece6a" stroke-opacity="1" d="M984 194h.01"/>
+<path class="y f40" stroke="#9ece6a" stroke-opacity="1" d="M1008 194h.01"/>
+<path class="y f41" stroke="#9ece6a" stroke-opacity="1" d="M1032 194h.01"/>
+<path class="y f42" stroke="#9ece6a" stroke-opacity="1" d="M1056 194h.01"/>
+<path class="y f43" stroke="#9ece6a" stroke-opacity="1" d="M1080 194h.01"/>
+<path class="y f44" stroke="#9ece6a" stroke-opacity="1" d="M1104 194h.01"/>
+<path class="y f45" stroke="#9ece6a" stroke-opacity="1" d="M1128 194h.01"/>
+<path class="y f46" stroke="#9ece6a" stroke-opacity="1" d="M1152 194h.01"/>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" role="img" aria-label="3x ICPC Regionalist: Chennai 2025, Amritapuri 2025, Chennai 2026. 3x CSE Gold Medalist: semesters 3, 4 and 5. Winner, SSN Datathon 2025. Semi-finalist, Flipkart GRiD 8.0, 2026. Regional finalist, SAP Hackfest 2025.">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.x,.y{transform-box:fill-box;transform-origin:center}.h{transform:scale(0)}.wy{animation:wy 8s linear infinite}@keyframes wy{0%,2.6%,100%{transform:none}1.3%{transform:scaleY(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="588" height="264" rx="22" fill="#12131d" stroke="#3b4261" stroke-width="2"/>
+<g fill="none" stroke-width="9.5" stroke-linecap="round">
+<path class="y wy" style="animation-delay:0.00s" stroke="#9ece6a" d="M40 48h.01M52 48h.01M64 48h.01M76 48h.01M88 48h.01M112 48h.01M160 48h.01"/>
+<path class="y wy" style="animation-delay:0.05s" stroke="#9ece6a" d="M76 60h.01M112 60h.01M160 60h.01"/>
+<path class="y wy" style="animation-delay:0.10s" stroke="#9ece6a" d="M64 72h.01M124 72h.01M148 72h.01"/>
+<path class="y wy" style="animation-delay:0.15s" stroke="#9ece6a" d="M76 84h.01M136 84h.01"/>
+<path class="y wy" style="animation-delay:0.20s" stroke="#9ece6a" d="M88 96h.01M124 96h.01M148 96h.01"/>
+<path class="y wy" style="animation-delay:0.25s" stroke="#9ece6a" d="M40 108h.01M88 108h.01M112 108h.01M160 108h.01"/>
+<path class="y wy" style="animation-delay:0.30s" stroke="#9ece6a" d="M52 120h.01M64 120h.01M76 120h.01M112 120h.01M160 120h.01"/>
+</g>
+<text x="184" y="102" font-size="42" font-weight="700" fill="#fff" text-anchor="start">ICPC Regionalist</text>
+<text x="32" y="188" font-size="40" font-weight="600" fill="#c0caf5" text-anchor="start">Chennai 2025 and 2026</text>
+<text x="32" y="238" font-size="40" font-weight="600" fill="#c0caf5" text-anchor="start">Amritapuri 2025</text>
+<rect x="611" y="1" width="588" height="264" rx="22" fill="#12131d" stroke="#3b4261" stroke-width="2"/>
+<g fill="none" stroke-width="9.5" stroke-linecap="round">
+<path class="y wy" style="animation-delay:1.00s" stroke="#e0af68" d="M650 48h.01M662 48h.01M674 48h.01M686 48h.01M698 48h.01M722 48h.01M770 48h.01"/>
+<path class="y wy" style="animation-delay:1.05s" stroke="#e0af68" d="M686 60h.01M722 60h.01M770 60h.01"/>
+<path class="y wy" style="animation-delay:1.10s" stroke="#e0af68" d="M674 72h.01M734 72h.01M758 72h.01"/>
+<path class="y wy" style="animation-delay:1.15s" stroke="#e0af68" d="M686 84h.01M746 84h.01"/>
+<path class="y wy" style="animation-delay:1.20s" stroke="#e0af68" d="M698 96h.01M734 96h.01M758 96h.01"/>
+<path class="y wy" style="animation-delay:1.25s" stroke="#e0af68" d="M650 108h.01M698 108h.01M722 108h.01M770 108h.01"/>
+<path class="y wy" style="animation-delay:1.30s" stroke="#e0af68" d="M662 120h.01M674 120h.01M686 120h.01M722 120h.01M770 120h.01"/>
+</g>
+<text x="794" y="102" font-size="42" font-weight="700" fill="#fff" text-anchor="start">CSE Gold Medalist</text>
+<text x="642" y="188" font-size="40" font-weight="600" fill="#c0caf5" text-anchor="start">Semesters 3, 4 and 5</text>
+<text x="642" y="238" font-size="40" font-weight="600" fill="#c0caf5" text-anchor="start">SSN</text>
+<rect x="1" y="287" width="386" height="222" rx="22" fill="#12131d" stroke="#3b4261" stroke-width="2"/>
+<text x="28" y="350" font-size="50" font-weight="800" fill="#ff9e64" text-anchor="start">Winner</text>
+<text x="28" y="416" font-size="40" font-weight="600" fill="#fff" text-anchor="start">SSN Datathon</text>
+<text x="28" y="472" font-size="40" font-weight="600" fill="#c0caf5" text-anchor="start">2025</text>
+<rect x="407" y="287" width="386" height="222" rx="22" fill="#12131d" stroke="#3b4261" stroke-width="2"/>
+<text x="434" y="350" font-size="50" font-weight="800" fill="#7dcfff" text-anchor="start">Semi-finalist</text>
+<text x="434" y="416" font-size="40" font-weight="600" fill="#fff" text-anchor="start">Flipkart GRiD 8.0</text>
+<text x="434" y="472" font-size="40" font-weight="600" fill="#c0caf5" text-anchor="start">2026</text>
+<rect x="813" y="287" width="386" height="222" rx="22" fill="#12131d" stroke="#3b4261" stroke-width="2"/>
+<text x="840" y="350" font-size="50" font-weight="800" fill="#bb9af7" text-anchor="start">Finalist</text>
+<text x="840" y="416" font-size="40" font-weight="600" fill="#fff" text-anchor="start">SAP Hackfest</text>
+<text x="840" y="472" font-size="40" font-weight="600" fill="#c0caf5" text-anchor="start">Regional, 2025</text>
+</svg>
