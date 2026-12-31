@@ -180,13 +180,17 @@ def stack():
     panel('stack', 1200, 560, 'Technologies and where I used them: ' + ', '.join(f'{a} in {b}' if b != 'Barclays' else f'{a} at {b}' for a, b, _ in rows), body, '.ln{stroke-dasharray:1;animation:ln 9s ease-in-out infinite}@keyframes ln{0%{stroke-dashoffset:1}22%,100%{stroke-dashoffset:0}}.pp{transform-box:fill-box;transform-origin:center;animation:pp 9s ease-out infinite}@keyframes pp{0%,17%{transform:scale(.94)}23%{transform:scale(1.07)}28%,100%{transform:scale(1)}}')
 
 def awards():
+    box = lambda x, y, w: f'<rect x="{x}" y="{y}" width="{w}" height="196" rx="14" fill="#12131d" stroke="#3b4261" stroke-width="2"/>'
     s = ''
     for x, c, title, sub, rows in [(0, GREEN, 'ICPC Regionalist', 'International Collegiate Programming Contest', ['Chennai 2026', 'Chennai 2025', 'Amritapuri 2025']),
                                    (610, YELLOW, 'CSE Gold Medalist', 'SSN College of Engineering', ['Semester 3', 'Semester 4', 'Semester 5'])]:
-        s += f'<rect x="{x}" width="590" height="250" rx="14" fill="#12131d" stroke="#3b4261" stroke-width="2"/>' + text(x + 32, 112, '3x', 88, c, SANS, 'start', 800) + text(x + 152, 74, title, 40, '#fff', SANS, 'start', 700) + text(x + 153, 112, sub, 20, DIM)
+        s += box(x, 0, 590) + text(x + 28, 92, '3x', 76, c, SANS, 'start', 800) + text(x + 138, 60, title, 36, '#fff', SANS, 'start', 700) + text(x + 139, 94, sub, 20, INK)
         for k, t in enumerate(rows):
-            s += f'<rect x="{x+32+k*178}" y="160" width="168" height="58" rx="8" fill="#24283b"/>' + text(x + 116 + k * 178, 197, t, 21, INK, SANS, 'middle', 600)
-    save('icpc-and-medals', f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 1204 254" role="img" aria-label="3x ICPC Regionalist and 3x CSE Gold Medalist">{s}</svg>''')
+            s += f'<rect x="{x+28+k*180}" y="122" width="172" height="50" rx="8" fill="#24283b"/>' + text(x + 114 + k * 180, 155, t, 21, INK, SANS, 'middle', 600)
+    for i, (big, t, y, c) in enumerate([('Winner', 'SSN Datathon', '2025', ORANGE), ('Semi-finalist', 'Flipkart GRiD 8.0', '2026', CYAN), ('Regional finalist', 'SAP Hackfest', '2025', PURPLE)]):
+        x = i * 406
+        s += box(x, 214, 388) + text(x + 28, 278, big, 40, c, SANS, 'start', 800) + text(x + 29, 322, t, 28, '#fff', SANS, 'start', 600) + f'<rect x="{x+28}" y="344" width="84" height="44" rx="8" fill="#24283b"/>' + text(x + 70, 374, y, 21, INK, SANS, 'middle', 600)
+    save('awards-grid', f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 1204 414" role="img" aria-label="Awards and hackathon results">{s}</svg>''')
 
 def card(slug, name, tag, c, scene, css='', label=''):
     tags = ''.join(text(48, 236 + i * 42, t, 31, DIM) for i, t in enumerate(tag))
@@ -312,11 +316,6 @@ def highlights():
         y = i * 128
         s += box(0, y, 1200, 114) + logo(n, 18, y + 16, 82) + text(126, y + 51, t, 32, BLUE, SANS, 'start', 700) + text(126, y + 88, o, 25, INK) + text(1168, y + 66, 'Since ' + d, 23, DIM, SANS, 'end')
     save('roles', wrap(626, 'Leadership roles at SSN', s))
-    s = ''
-    for i, (big, t, o, c) in enumerate([('Winner', 'SSN Datathon', '2025', ORANGE), ('Semi-finalist', 'Flipkart GRiD 8.0', '2026', CYAN), ('Regional finalist', 'SAP Hackfest', '2025', PURPLE)]):
-        x = i * 406
-        s += box(x, 0, 388, 190) + text(x + 30, 72, big, 42, c, SANS, 'start', 800) + text(x + 31, 122, t, 31, '#fff', SANS, 'start', 600) + text(x + 31, 160, o, 26, INK)
-    save('hackathons', wrap(190, 'Hackathon results', s))
 
 def extras():
     save('divider', f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 30" role="presentation"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="600" y1="0" y2="0" spreadMethod="reflect"><stop stop-color="{BLUE}"/><stop offset=".35" stop-color="{CYAN}"/><stop offset=".7" stop-color="{PURPLE}"/><stop offset="1" stop-color="{RED}"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;1200 0" dur="6s" repeatCount="indefinite"/></linearGradient><linearGradient id="f" x1="0" x2="1"><stop stop-color="#000"/><stop offset=".25" stop-color="#fff"/><stop offset=".75" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="m"><rect width="1200" height="30" fill="url(#f)"/></mask></defs><rect y="13" width="1200" height="4" rx="2" fill="url(#g)" mask="url(#m)"/></svg>""")
