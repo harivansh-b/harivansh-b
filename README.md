@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Harivansh B, software engineer: backend, distributed systems and AI. LeetCode Guardian and 3x ICPC Regionalist." />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1400&color=7AA2F7&center=true&vCenter=true&width=760&height=46&lines=traced+requests+across+microservices+at+Barclays;stopped+poisoned+updates+in+a+medical+AI+model;took+scam+recall+from+60.0%25+to+86.7%25,+offline;turned+handwriting+into+an+installable+font" alt="Traced requests across microservices at Barclays. Stopped poisoned updates in a medical AI model. Took scam recall from 60.0% to 86.7%, offline. Turned handwriting into an installable font." />
+<img src="./assets/header.svg" width="100%" alt="Harivansh B, software engineer. B.E. Computer Science, SSN, 2027. 3x ICPC Regionalist, LeetCode Guardian, Codeforces Specialist, CGPA 9.205 of 10." />
 
 **I build backends you can trace when something breaks.**
 
@@ -22,11 +20,11 @@
 <details open>
 <summary><h2>About Me</h2></summary>
 
-I'm a competitive programmer and backend developer, in my final year of **B.E. Computer Science at SSN College of Engineering** (2023 to 2027, CGPA 9.205).
+Hi, I'm Harivansh, a final-year Computer Science student at **SSN College of Engineering** in Chennai.
 
-I've competed in **three ICPC regionals**, reached **Guardian on LeetCode** and **Specialist on Codeforces**, and solved over 2,400 problems across four judges. I also help lead competitive programming at the SSN Coding Club.
+I've solved over 2,400 problems on LeetCode, Codeforces, AtCoder and CodeChef. That has taken me to **three ICPC regionals**, **Guardian** on LeetCode and **Specialist** on Codeforces, plus a 125-day LeetCode streak. I also help lead competitive programming at the SSN Coding Club.
 
-I'm looking for a **software engineering role** on a backend or distributed systems team.
+Outside contests, I enjoy building software that is fast and reliable. I'm most at home in **backend and distributed systems**, and that's the kind of **software engineering role** I'm looking for when I graduate in 2027.
 
 <img src="https://img.shields.io/badge/Degree-B.E._CSE_2027-24283b?style=flat-square&labelColor=1a1b26&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM3YWEyZjciIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0yMS40MiAxMC45MjJhMSAxIDAgMCAwLS4wMTktMS44MzhMMTIuODMgNS4xOGEyIDIgMCAwIDAtMS42NiAwTDIuNiA5LjA4YTEgMSAwIDAgMCAwIDEuODMybDguNTcgMy45MDhhMiAyIDAgMCAwIDEuNjYgMHoiIC8%2BIDxwYXRoIGQ9Ik0yMiAxMHY2IiAvPiA8cGF0aCBkPSJNNiAxMi41VjE2YTYgMyAwIDAgMCAxMiAwdi0zLjUiIC8%2BIDwvc3ZnPg%3D%3D" width="173" alt="Degree: B.E. CSE 2027" /> <img src="https://img.shields.io/badge/CGPA-9.205_of_10-24283b?style=flat-square&labelColor=1a1b26&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNiYjlhZjciIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Im0xNS40NzcgMTIuODkgMS41MTUgOC41MjZhLjUuNSAwIDAgMS0uODEuNDdsLTMuNTgtMi42ODdhMSAxIDAgMCAwLTEuMTk3IDBsLTMuNTg2IDIuNjg2YS41LjUgMCAwIDEtLjgxLS40NjlsMS41MTQtOC41MjYiIC8%2BIDxjaXJjbGUgY3g9IjEyIiBjeT0iOCIgcj0iNiIgLz4gPC9zdmc%2B" width="146" alt="CGPA: 9.205 of 10" /> <img src="https://img.shields.io/badge/Open_to-SDE_roles-24283b?style=flat-square&labelColor=1a1b26&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM5ZWNlNmEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xNiAyMFY0YTIgMiAwIDAgMC0yLTJoLTRhMiAyIDAgMCAwLTIgMnYxNiIgLz4gPHJlY3Qgd2lkdGg9IjIwIiBoZWlnaHQ9IjE0IiB4PSIyIiB5PSI2IiByeD0iMiIgLz4gPC9zdmc%2B" width="146" alt="Open to: SDE roles" />
 
