@@ -87,31 +87,26 @@ def header():
         a, b = i / n, (i + 1) / n
         ks = f'0;{a+.001:.3f};{a+.04:.3f};{b-.03:.3f};{b-.001:.3f};1'
         rot += f'<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="{ks}" values="0;0;1;1;0;0"/><animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite" keyTimes="{ks}" values="0 24;0 24;0 0;0 0;0 -24;0 -24"/>{text(64, 262, t, 42, CYAN, SANS, "start", 600)}</g>'
-    tags = ''
-    for i, (x, y, t, c) in enumerate([(1086, 62, 'Ex-Barclays SDE Intern', ORANGE), (872, 330, 'CSE Gold Medalist', YELLOW)]):
-        w = len(t) * 9.6 + 50
-        x = min(x, 1168 - w / 2)
-        tags += (f'<g class="fl" style="animation-delay:-{i*1.7}s"><rect x="{x-w/2:.0f}" y="{y-22}" width="{w:.0f}" height="44" rx="22" fill="#171926" fill-opacity=".9" stroke="{c}" stroke-width="2"/>'
-                 f'<circle cx="{x-w/2+21:.0f}" cy="{y}" r="5" fill="{c}"/>{text(round(x+9), y+7, t, 19, "#fff", SANS, "middle", 600)}</g>')
     hud = ''
     for i, (v, lab, c) in enumerate([(stats['leetcode']['value'], 'LeetCode rating', ORANGE), ('3x', 'ICPC Regionalist', CYAN), (stats['codeforces']['value'], 'Codeforces rating', GREEN), ('9.205', 'CGPA out of 10', PURPLE)]):
-        x = 60 + i * 274
-        hud += f'<rect x="{x}" y="384" width="258" height="122" rx="18" fill="#fff" fill-opacity=".065" stroke="#fff" stroke-opacity=".16" stroke-width="1.5"/><rect x="{x+22}" y="402" width="34" height="4" rx="2" fill="{c}"/>' + roll(x + 20, 456, v, 50, '#fff', i * .3) + text(x + 22, 488, lab, 20, DIM)
-    save('header', f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 550" role="img" aria-label="Harivansh B, software engineer in backend, distributed systems and AI. LeetCode rating {stats['leetcode']['value']}, 3 times ICPC regionalist, Codeforces rating {stats['codeforces']['value']}, CGPA 9.205 out of 10">
+        x = 60 + i * 214
+        hud += f'<rect x="{x}" y="372" width="198" height="92" rx="16" fill="#fff" fill-opacity=".07" stroke="{c}" stroke-opacity=".45" stroke-width="1.5"/>' + roll(x + 18, 418, v, 40, '#fff', i * .3) + text(x + 19, 448, lab, 19, INK)
+    save('banner', f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 500" role="img" aria-label="Harivansh B, software engineer in backend, distributed systems and AI. LeetCode rating {stats['leetcode']['value']}, 3 times ICPC regionalist, Codeforces rating {stats['codeforces']['value']}, CGPA 9.205 out of 10">
 <defs>{AURORA}
 <linearGradient id="nm" gradientUnits="userSpaceOnUse" x1="60" x2="780" y1="0" y2="0"><stop stop-color="#fff"/><stop offset=".4" stop-color="#fff"/><stop offset=".5" stop-color="{CYAN}"/><stop offset=".6" stop-color="{PURPLE}"/><stop offset=".72" stop-color="#fff"/><stop offset="1" stop-color="#fff"/><animateTransform attributeName="gradientTransform" type="translate" values="-560 0;560 0;560 0" keyTimes="0;.6;1" dur="6s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="hb"><stop stop-color="{CYAN}" stop-opacity=".75"/><stop offset=".45" stop-color="{PURPLE}" stop-opacity=".42"/><stop offset="1" stop-color="{PURPLE}" stop-opacity="0"/></radialGradient><filter id="gw" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="16"/></filter><filter id="rb" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="11"/></filter>
 <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{CYAN}"/><stop offset=".5" stop-color="{PURPLE}"/><stop offset="1" stop-color="{RED}"/></linearGradient>
 <linearGradient id="bd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="reflect"><stop stop-color="#3b4261"/><stop offset=".5" stop-color="{CYAN}"/><stop offset="1" stop-color="{PURPLE}"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;1200 0" dur="7s" repeatCount="indefinite"/></linearGradient>
-<clipPath id="c"><rect width="1200" height="550" rx="26"/></clipPath><clipPath id="av"><circle cx="985" cy="196" r="112"/></clipPath></defs>
-<style>{DRIFT}.ht{{animation:ht 3.9s ease-in-out infinite}}@keyframes ht{{0%,100%{{opacity:.1}}50%{{opacity:.55}}}}.ri{{transform-box:fill-box;transform-origin:center;animation:ri 8s linear infinite}}@keyframes ri{{to{{transform:rotate(360deg)}}}}.rv{{animation-direction:reverse;animation-duration:14s}}.wv{{transform-box:fill-box;transform-origin:center;animation:wv 4.8s ease-out infinite}}@keyframes wv{{from{{transform:scale(1);opacity:.55}}to{{transform:scale(1.7);opacity:0}}}}.fl{{animation:fl 5s ease-in-out infinite}}@keyframes fl{{50%{{transform:translateY(-10px)}}}}{CALM}</style>
-<g clip-path="url(#c)"><rect width="1200" height="550" fill="#12131d"/>
+<clipPath id="c"><rect width="1200" height="500" rx="26"/></clipPath><clipPath id="av"><circle cx="985" cy="196" r="112"/></clipPath></defs>
+<style>{DRIFT}.ht{{animation:ht 3.9s ease-in-out infinite}}@keyframes ht{{0%,100%{{opacity:.1}}50%{{opacity:.55}}}}.ri{{transform-box:fill-box;transform-origin:center;animation:ri 8s linear infinite}}@keyframes ri{{to{{transform:rotate(360deg)}}}}.rv{{animation-direction:reverse;animation-duration:14s}}.wv{{transform-box:fill-box;transform-origin:center;animation:wv 4.8s ease-out infinite}}@keyframes wv{{from{{transform:scale(1);opacity:.55}}to{{transform:scale(1.7);opacity:0}}}}.fl{{animation:fl 5s ease-in-out infinite}}@keyframes fl{{50%{{transform:translateY(-10px)}}}}.gl{{animation:gl 4s ease-in-out infinite}}@keyframes gl{{0%,100%{{opacity:.5}}50%{{opacity:1}}}}{CALM}</style>
+<g clip-path="url(#c)"><rect width="1200" height="500" fill="#12131d"/>
 <ellipse class="m1" cx="200" cy="80" rx="460" ry="260" fill="url(#a1)"/><ellipse class="m2" cx="900" cy="140" rx="480" ry="280" fill="url(#a2)"/><ellipse class="m3" cx="620" cy="480" rx="520" ry="240" fill="url(#a3)"/><ellipse class="m4" cx="1080" cy="480" rx="380" ry="230" fill="url(#a4)"/>
-<rect width="1200" height="550" fill="#12131d" fill-opacity=".5"/><g fill="#fff">{dots}</g>
-<g fill="none" stroke="url(#rg)"><circle class="wv" cx="985" cy="196" r="124" stroke-width="2"/><circle class="wv" style="animation-delay:-1.6s" cx="985" cy="196" r="124" stroke-width="2"/><circle class="wv" style="animation-delay:-3.2s" cx="985" cy="196" r="124" stroke-width="2"/>
+<rect width="1200" height="500" fill="#12131d" fill-opacity=".28"/><g fill="#fff">{dots}</g>
+<circle class="gl" cx="985" cy="196" r="250" fill="url(#hb)"/><circle class="gl" cx="985" cy="196" r="126" fill="none" stroke="url(#rg)" stroke-width="20" filter="url(#rb)"/><g fill="none" stroke="url(#rg)"><circle class="wv" cx="985" cy="196" r="124" stroke-width="2"/><circle class="wv" style="animation-delay:-1.6s" cx="985" cy="196" r="124" stroke-width="2"/><circle class="wv" style="animation-delay:-3.2s" cx="985" cy="196" r="124" stroke-width="2"/>
 <circle class="ri" cx="985" cy="196" r="126" stroke-width="8" stroke-dasharray="520 272" stroke-linecap="round"/><circle class="ri rv" cx="985" cy="196" r="144" stroke-width="3" stroke-dasharray="120 60 30 91.6" stroke-linecap="round"/></g>
 <image xlink:href="data:image/jpeg;base64,{avatar}" href="data:image/jpeg;base64,{avatar}" x="873" y="84" width="224" height="224" clip-path="url(#av)"/>
-{text(64, 90, 'Software Engineer', 28, INK, SANS, 'start', 600)}{text(56, 200, name, 122, 'url(#nm)', SANS, 'start', 800)}{rot}{text(64, 322, 'B.E. Computer Science, SSN College of Engineering, 2027', 25, DIM)}{tags}
-{hud}</g><rect x="1.5" y="1.5" width="1197" height="547" rx="26" fill="none" stroke="url(#bd)" stroke-width="3"/></svg>""")
+{text(64, 90, 'Software Engineer', 28, INK, SANS, 'start', 600)}<g class="gl" filter="url(#gw)">{text(56, 200, name, 122, BLUE, SANS, 'start', 800)}</g>{text(56, 200, name, 122, 'url(#nm)', SANS, 'start', 800)}{rot}{text(64, 322, 'B.E. Computer Science, SSN College of Engineering, 2027', 25, DIM)}
+{hud}</g><rect x="1.5" y="1.5" width="1197" height="497" rx="26" fill="none" stroke="url(#bd)" stroke-width="3"/></svg>""")
 
 # ================================================================ project scenes
 CSS = f'''.dash{{stroke-dasharray:5 11;animation:da 1.1s linear infinite}}.pu{{transform-box:fill-box;transform-origin:center;animation:pu 2.6s ease-out infinite}}.bo{{transform-box:fill-box;transform-origin:center;animation:bo 3s ease-in-out infinite}}
