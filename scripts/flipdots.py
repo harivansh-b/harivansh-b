@@ -1,6 +1,7 @@
 """Draws the flip-dot artwork: header, project cards and data panels.
-Run from the repository root, after build_art.py: python scripts/flipdots.py"""
-import base64, datetime, json, math
+Run from the repository root, after build_art.py: python scripts/flipdots.py
+Add "header" to draw only the header."""
+import base64, datetime, json, math, sys
 
 BLUE, CYAN, PURPLE, GREEN, ORANGE, RED, YELLOW, INK, DIM = '#7aa2f7 #7dcfff #bb9af7 #9ece6a #ff9e64 #f7768e #e0af68 #c0caf5 #a9b1d6'.split()
 CARD, BOARD, LINE = '#12131d', '#1a1b26', '#3b4261'
@@ -113,7 +114,7 @@ def hero():
 @keyframes g{{from{{transform:translate(-90px,-30px)}}to{{transform:translate(130px,40px)}}}}
 @keyframes p{{from{{transform:none;opacity:.8}}to{{transform:scale(1.5);opacity:0}}}}
 '''
-    save('hero', 1200, 520, f"Harivansh B, software engineer. 3x ICPC Regionalist, LeetCode {stats['leetcode']['value']}, Codeforces {stats['codeforces']['value']}, CGPA 9.205 of 10.", css, f'''<defs>
+    save('header', 1200, 520, f"Harivansh B, software engineer. 3x ICPC Regionalist, LeetCode {stats['leetcode']['value']}, Codeforces {stats['codeforces']['value']}, CGPA 9.205 of 10.", css, f'''<defs>
 {grads}
 <filter id="b" x="-10%" y="-80%" width="120%" height="260%"><feGaussianBlur stdDeviation="15"/></filter>
 <filter id="s" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter>
@@ -304,5 +305,5 @@ def quote():
     save('quote', 1200, 240, 'Anyone can make it work once. Engineering is making it work every time.', d.css(), '\n'.join([
         frame(1200, 240), text(600, 76, 'Anyone can make it work once.', 46, DIM, 600, 'middle'), text(600, 142, 'Engineering is making it work every time.', 50, '#fff', 700, 'middle'), d.svg()]))
 
-for draw in (hero, cards, ratings, leetcode, github, awards, leadership, quote): draw()
-print('drew 15 files in assets/')
+for draw in (hero,) if 'header' in sys.argv else (hero, cards, ratings, leetcode, github, awards, leadership, quote): draw()
+print('artwork drawn in assets/')

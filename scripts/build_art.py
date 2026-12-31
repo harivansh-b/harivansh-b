@@ -2,27 +2,14 @@ import re
 """Draws the animated README artwork using live coding stats.
 
 Run from the repository root: python scripts/build_art.py
-Stats come from the portfolio API. If a platform is unreachable, its last good values are kept.
+Run scripts/live_numbers.py first: it writes the numbers to scripts/stats.json.
 """
-import base64, datetime, json, math, os, random, urllib.request
+import base64, datetime, json, math, os, random
 
-API = 'https://harivansh-b.vercel.app/api/profiles?id='
 CACHE = 'scripts/stats.json'
 os.makedirs('assets', exist_ok=True)
-stats = json.load(open(CACHE, encoding='utf-8')) if os.path.exists(CACHE) else {}
+stats = json.load(open(CACHE, encoding='utf-8'))
 TODAY = datetime.datetime.now(datetime.timezone.utc).date()
-SINCE = (TODAY - datetime.timedelta(days=371)).isoformat()
-for _id in ('leetcode', 'codeforces', 'codechef', 'atcoder', 'github'):
-    try:
-        with urllib.request.urlopen(urllib.request.Request(API + _id, headers={'User-Agent': 'readme-art'}), timeout=25) as r:
-            d = json.load(r)
-        new = {'value': d['value'], 'label': d['label'], 'stats': d['stats'], 'history': [h[1] for h in d.get('history', [])],
-               'split': d.get('split', {}).get('parts', []), 'days': {k: v for k, v in sorted(d['days'].items()) if k >= SINCE} if _id in ('leetcode', 'github') else {}}
-        if int(new['value'].replace(',', '')) > 0 and (_id == 'github' or len(new['history']) > 1):
-            stats[_id] = new
-    except Exception as e:
-        print('kept previous values for', _id, '-', e)
-json.dump(stats, open(CACHE, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
 
 def stat(_id, label):
     return next(x['value'] for x in stats[_id]['stats'] if x['label'] == label)
