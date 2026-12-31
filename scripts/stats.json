@@ -560,7 +560,7 @@
   "days": {}
  },
  "github": {
-  "value": "591",
+  "value": "593",
   "label": "Contributions in the last year",
   "stats": [
    {
@@ -604,8 +604,6 @@
    }
   ],
   "days": {
-   "2025-12-26": 1,
-   "2025-12-27": 1,
    "2025-12-29": 1,
    "2026-01-01": 1,
    "2026-01-05": 1,
@@ -708,7 +706,66 @@
    "2026-12-28": 8,
    "2026-12-29": 9,
    "2026-12-30": 11,
-   "2026-12-31": 34
+   "2026-12-31": 35
   }
+ },
+ "geeksforgeeks": {
+  "value": "158",
+  "label": "Problems solved",
+  "stats": [
+   {
+    "label": "Coding score",
+    "value": "447"
+   },
+   {
+    "label": "Institute rank",
+    "value": "#7"
+   },
+   {
+    "label": "Longest daily streak",
+    "value": "13 days"
+   }
+  ],
+  "split": [
+   {
+    "label": "Basic",
+    "value": 8
+   },
+   {
+    "label": "Easy",
+    "value": 37
+   },
+   {
+    "label": "Medium",
+    "value": 101
+   },
+   {
+    "label": "Hard",
+    "value": 12
+   }
+  ],
+  "history": [],
+  "days": {}
+ },
+ "hackerrank": {
+  "value": "2",
+  "label": "Gold (5★) badges",
+  "stats": [
+   {
+    "label": "Challenges solved",
+    "value": "160"
+   },
+   {
+    "label": "Badges earned",
+    "value": "7"
+   },
+   {
+    "label": "Stars earned",
+    "value": "27"
+   }
+  ],
+  "history": [],
+  "split": [],
+  "days": {}
  }
 }
