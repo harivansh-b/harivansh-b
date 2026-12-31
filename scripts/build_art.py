@@ -97,7 +97,7 @@ def header():
     for i, (v, lab, c) in enumerate([(stats['leetcode']['value'], 'LeetCode rating', ORANGE), ('3x', 'ICPC Regionalist', CYAN), (stats['codeforces']['value'], 'Codeforces rating', GREEN), ('9.205', 'CGPA out of 10', PURPLE)]):
         x = 60 + i * 274
         hud += f'<rect x="{x}" y="384" width="258" height="122" rx="18" fill="#fff" fill-opacity=".065" stroke="#fff" stroke-opacity=".16" stroke-width="1.5"/><rect x="{x+22}" y="402" width="34" height="4" rx="2" fill="{c}"/>' + roll(x + 20, 456, v, 50, '#fff', i * .3) + text(x + 22, 488, lab, 20, DIM)
-    save('hero', f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 550" role="img" aria-label="Harivansh B, software engineer in backend, distributed systems and AI. LeetCode rating {stats['leetcode']['value']}, 3 times ICPC regionalist, Codeforces rating {stats['codeforces']['value']}, CGPA 9.205 out of 10">
+    save('header', f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 550" role="img" aria-label="Harivansh B, software engineer in backend, distributed systems and AI. LeetCode rating {stats['leetcode']['value']}, 3 times ICPC regionalist, Codeforces rating {stats['codeforces']['value']}, CGPA 9.205 out of 10">
 <defs>{AURORA}
 <linearGradient id="nm" gradientUnits="userSpaceOnUse" x1="60" x2="780" y1="0" y2="0"><stop stop-color="#fff"/><stop offset=".4" stop-color="#fff"/><stop offset=".5" stop-color="{CYAN}"/><stop offset=".6" stop-color="{PURPLE}"/><stop offset=".72" stop-color="#fff"/><stop offset="1" stop-color="#fff"/><animateTransform attributeName="gradientTransform" type="translate" values="-560 0;560 0;560 0" keyTimes="0;.6;1" dur="6s" repeatCount="indefinite"/></linearGradient>
 <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{CYAN}"/><stop offset=".5" stop-color="{PURPLE}"/><stop offset="1" stop-color="{RED}"/></linearGradient>
@@ -329,7 +329,7 @@ def ratings():
                 + text(x0 + 24, 46, name, 24, DIM) + roll(x0 + 22, 112, stats[k]['value'], 62, c, i * .4) + text(x0 + 24, 154, tier(k), 23, INK)
                 + f'<path d="{d} L{ex:.1f} 306 L{x0+24} 306 Z" fill="url(#a{i})"/><path class="l" pathLength="1" d="{d}" fill="none" stroke="{c}" stroke-width="4" stroke-linejoin="round"/>'
                 f'<circle class="e" cx="{ex:.1f}" cy="{ey:.1f}" r="6" fill="none" stroke="{c}" stroke-width="2"/><circle cx="{ex:.1f}" cy="{ey:.1f}" r="6" fill="#fff"/>')
-    save('ratings', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Contest rating history: {", ".join(alt)}"><style>{css}</style>{out}</svg>')
+    save('rating-history', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Contest rating history: {", ".join(alt)}"><style>{css}</style>{out}</svg>')
 
 for f in (header, ratings, leetcode, github, awards, barclays, tinylink, medchain, guardian, nexus, eventra, vitasync, glyphly, scancart, extras):
     f()
