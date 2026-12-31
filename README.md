@@ -31,7 +31,7 @@ I'm finishing a **B.E. in Computer Science at SSN College of Engineering** (2023
 <details open>
 <summary><h2>Engineering Experience</h2></summary>
 
-<p align="center"><img src="./assets/card-barclays.svg" width="90%" alt="Barclays, Software Development Engineer Intern, June to July 2026" /></p>
+<p align="center"><img src="./assets/card-barclays.svg" width="80%" alt="Barclays, Software Development Engineer Intern, June to July 2026" /></p>
 
 ### Distributed Tracing SDK
 
@@ -66,7 +66,7 @@ I'm finishing a **B.E. in Computer Science at SSN College of Engineering** (2023
 <details open>
 <summary><h2>Featured Projects</h2></summary>
 
-<p align="center"><a href="https://med-chain-blue.vercel.app"><img src="./assets/card-medchain.svg" width="90%" alt="MedChain: hospitals send model updates, a poisoned one is stopped, and the rest are recorded on-chain" /></a></p>
+<p align="center"><a href="https://med-chain-blue.vercel.app"><img src="./assets/card-medchain.svg" width="80%" alt="MedChain: hospitals send model updates, a poisoned one is stopped, and the rest are recorded on-chain" /></a></p>
 
 ### MedChain: train on data you're not allowed to see
 
@@ -89,7 +89,7 @@ The interesting problem is trust, because one bad hospital could poison everyone
 
 </details>
 
-<p align="center"><a href="https://github.com/harivansh-b/ARM-Hackathon"><img src="./assets/card-guardian.svg" width="90%" alt="Guardian: a scanner checks messages and marks one as a scam" /></a></p>
+<p align="center"><a href="https://github.com/harivansh-b/ARM-Hackathon"><img src="./assets/card-guardian.svg" width="80%" alt="Guardian: a scanner checks messages and marks one as a scam" /></a></p>
 
 ### Guardian: scam detection that works with the internet off
 
@@ -112,7 +112,7 @@ A local Llama model explains each verdict but is never allowed to make one. Fixe
 
 </details>
 
-<p align="center"><a href="https://tinylink-plum-psi.vercel.app"><img src="./assets/card-tinylink.svg" width="90%" alt="TinyLink: a long address collapses into a short link and clicks turn into a chart" /></a></p>
+<p align="center"><a href="https://tinylink-plum-psi.vercel.app"><img src="./assets/card-tinylink.svg" width="80%" alt="TinyLink: a long address collapses into a short link and clicks turn into a chart" /></a></p>
 
 ### TinyLink: a URL shortener, taken seriously
 
@@ -135,7 +135,7 @@ It takes real plans through Razorpay, and an upgrade only happens after the serv
 
 </details>
 
-<p align="center"><a href="https://github.com/harivansh-b/Glyphly"><img src="./assets/card-glyphly.svg" width="90%" alt="Glyphly: a handwritten letter is traced into curves and becomes a font" /></a></p>
+<p align="center"><a href="https://github.com/harivansh-b/Glyphly"><img src="./assets/card-glyphly.svg" width="80%" alt="Glyphly: a handwritten letter is traced into curves and becomes a font" /></a></p>
 
 ### Glyphly: your handwriting, as a font
 
@@ -156,7 +156,7 @@ Photograph your alphabet and get back a TTF you can install. OpenCV finds each l
 
 </details>
 
-<p align="center"><a href="https://eventra-wheat-omega.vercel.app"><img src="./assets/card-eventra.svg" width="90%" alt="Eventra: a ticket QR code is scanned and the guest is checked in" /></a></p>
+<p align="center"><a href="https://eventra-wheat-omega.vercel.app"><img src="./assets/card-eventra.svg" width="80%" alt="Eventra: a ticket QR code is scanned and the guest is checked in" /></a></p>
 
 ### Eventra: events from sign-up to check-in
 
@@ -177,7 +177,7 @@ Eventra runs an event from sign-up to QR check-in, and refuses a pass that's alr
 
 </details>
 
-<p align="center"><a href="https://nexus-finance-olive.vercel.app"><img src="./assets/card-nexus.svg" width="90%" alt="Nexus Finance: a portfolio line climbs beside buy, sell and watch actions" /></a></p>
+<p align="center"><a href="https://nexus-finance-olive.vercel.app"><img src="./assets/card-nexus.svg" width="80%" alt="Nexus Finance: a portfolio line climbs beside buy, sell and watch actions" /></a></p>
 
 ### Nexus Finance: practice trading at live prices
 
@@ -198,7 +198,7 @@ Nexus Finance is a practice crypto desk at live prices. If Redis goes down, it c
 
 </details>
 
-<p align="center"><a href="https://github.com/harivansh-b/VitaSync"><img src="./assets/card-vitasync.svg" width="90%" alt="VitaSync: a heartbeat line runs while daily doses are ticked off" /></a></p>
+<p align="center"><a href="https://github.com/harivansh-b/VitaSync"><img src="./assets/card-vitasync.svg" width="80%" alt="VitaSync: a heartbeat line runs while daily doses are ticked off" /></a></p>
 
 ### VitaSync: a family's health in one app
 
@@ -219,7 +219,7 @@ VitaSync keeps a family's medicines, visits and bills together, with a voice ass
 
 </details>
 
-<p align="center"><a href="https://harivansh-b.github.io/ScanCart-AI/"><img src="./assets/card-scancart.svg" width="90%" alt="ScanCart AI: a price tag is scanned and items add up on a live bill" /></a></p>
+<p align="center"><a href="https://harivansh-b.github.io/ScanCart-AI/"><img src="./assets/card-scancart.svg" width="80%" alt="ScanCart AI: a price tag is scanned and items add up on a live bill" /></a></p>
 
 ### ScanCart AI: know the bill before checkout
 
