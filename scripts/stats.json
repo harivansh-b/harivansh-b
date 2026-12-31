@@ -462,7 +462,7 @@
   "days": {}
  },
  "codechef": {
-  "value": "1710",
+  "value": "1709",
   "label": "Rating · 3 star",
   "stats": [
    {
@@ -560,12 +560,12 @@
   "days": {}
  },
  "github": {
-  "value": "595",
+  "value": "599",
   "label": "Contributions in the last year",
   "stats": [
    {
     "label": "All-time contributions",
-    "value": "1,054"
+    "value": "1,061"
    },
    {
     "label": "Public repositories",
@@ -706,7 +706,7 @@
    "2026-12-28": 8,
    "2026-12-29": 9,
    "2026-12-30": 11,
-   "2026-12-31": 37
+   "2026-12-31": 41
   }
  },
  "geeksforgeeks": {
