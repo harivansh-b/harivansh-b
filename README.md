@@ -281,14 +281,14 @@ ScanCart AI adds up your shopping from photos of price tags, and works without a
 <details open>
 <summary><h2>Professional Experience</h2></summary>
 
-<img src="./assets/roles.svg" width="100%" alt="President, NetSy at SSN. Deputy Lead for Competitive Programming, SSN Coding Club. Webmaster, Computer Society of India. Event Head, Association of Computer Engineers. Student Placement and Alumni Representative, IEEE Computational Intelligence Society." />
+<p align="center"><img src="./assets/roles.svg" width="80%" alt="President, NetSy at SSN. Deputy Lead for Competitive Programming, SSN Coding Club. Webmaster, Computer Society of India. Event Head, Association of Computer Engineers. Student Placement and Alumni Representative, IEEE Computational Intelligence Society." /></p>
 
 </details>
 
 <details open>
 <summary><h2>Achievements</h2></summary>
 
-<img src="./assets/awards-grid.svg" width="100%" alt="3x ICPC Regionalist: Chennai 2026, Chennai 2025 and Amritapuri 2025. 3x CSE Gold Medalist at SSN: semesters 3, 4 and 5. Winner, SSN Datathon 2025. Semi-finalist, Flipkart GRiD 8.0, 2026. Regional finalist, SAP Hackfest 2025." />
+<p align="center"><img src="./assets/awards-grid.svg" width="80%" alt="3x ICPC Regionalist: Chennai 2026, Chennai 2025 and Amritapuri 2025. 3x CSE Gold Medalist at SSN: semesters 3, 4 and 5. Winner, SSN Datathon 2025. Semi-finalist, Flipkart GRiD 8.0, 2026. Regional finalist, SAP Hackfest 2025." /></p>
 
 </details>
 
