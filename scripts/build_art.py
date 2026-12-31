@@ -123,11 +123,10 @@ def halftone(x0, cols, rows, size=20):
     return f'<g fill="#fff">{out}</g>'
 HT = '.ht{animation:ht 3.9s ease-in-out infinite}@keyframes ht{0%,100%{opacity:.07}50%{opacity:.34}}'
 
-def panel(slug, w, h, label, body, css='', tint=(BLUE, PURPLE)):
-    """Glass panel shared by the data sections."""
-    save(slug, f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{label}"><defs><radialGradient id="p1"><stop stop-color="{tint[0]}" stop-opacity=".5"/><stop offset="1" stop-color="{tint[0]}" stop-opacity="0"/></radialGradient><radialGradient id="p2"><stop stop-color="{tint[1]}" stop-opacity=".48"/><stop offset="1" stop-color="{tint[1]}" stop-opacity="0"/></radialGradient>
-<linearGradient id="bd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="reflect"><stop stop-color="#3b4261"/><stop offset=".5" stop-color="{tint[0]}"/><stop offset="1" stop-color="{tint[1]}"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;1200 0" dur="7s" repeatCount="indefinite"/></linearGradient><clipPath id="c"><rect width="{w}" height="{h}" rx="26"/></clipPath></defs>
-<style>{DRIFT}{HT}{css}{CALM}</style><g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="#12131d"/><ellipse class="m1" cx="180" cy="40" rx="480" ry="{h*.6:.0f}" fill="url(#p1)"/><ellipse class="m2" cx="980" cy="{h}" rx="520" ry="{h*.65:.0f}" fill="url(#p2)"/><rect width="{w}" height="{h}" fill="#12131d" fill-opacity=".5"/>{halftone(w-440, 22, 9)}{body}</g><rect x="1.5" y="1.5" width="{w-3}" height="{h-3}" rx="26" fill="none" stroke="url(#bd)" stroke-width="3"/></svg>''')
+def panel(slug, w, h, label, body, css=''):
+    """Flat panel shared by the data sections."""
+    save(slug, f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{label}"><defs><clipPath id="c"><rect width="{w}" height="{h}" rx="22"/></clipPath></defs>
+<style>{HT}{css}{CALM}</style><g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="#12131d"/>{halftone(w-440, 22, 9)}{body}</g><rect x="1" y="1" width="{w-2}" height="{h-2}" rx="22" fill="none" stroke="#3b4261" stroke-width="2"/></svg>''')
 
 def leetcode():
     L = stats['leetcode']
@@ -153,7 +152,7 @@ def leetcode():
                 n = L['days'].get(day.isoformat(), 0)
                 g += f'<rect x="{58+wk*21}" y="{366+d*21}" width="17" height="17" rx="4" fill="{ORANGE if n else "#fff"}" fill-opacity="{(.35 if n < 3 else .6 if n < 8 else 1) if n else .07}"/>'
         body += f'<g class="wv" style="animation-delay:{wk*.06:.2f}s">{g}</g>'
-    panel('leetcode', 1200, 540, f"LeetCode: {total} solved, contest rating {L['value']}, and submissions over the last year", body, '.wv{animation:wv 5s ease-in-out infinite}@keyframes wv{0%,24%,100%{opacity:1}12%{opacity:.35}}', (ORANGE, RED))
+    panel('leetcode-stats', 1200, 540, f"LeetCode: {total} solved, contest rating {L['value']}, and submissions over the last year", body, '.wv{animation:wv 5s ease-in-out infinite}@keyframes wv{0%,24%,100%{opacity:1}12%{opacity:.35}}')
 
 def github():
     G = stats['github']
@@ -162,12 +161,12 @@ def github():
     top, body = max(wk) or 1, ''
     for i, n in enumerate(wk):
         h = 6 + 178 * math.sqrt(n / top)
-        body += f'<rect class="gb" style="animation-delay:{i*.045:.2f}s" x="{58+i*21}" y="{366-h:.0f}" width="14" height="{h:.0f}" rx="5" fill="url(#gg)"/>'
+        body += f'<rect class="gb" style="animation-delay:{i*.045:.2f}s" x="{58+i*21}" y="{366-h:.0f}" width="14" height="{h:.0f}" rx="5" fill="{CYAN}"/>'
         d = start + datetime.timedelta(days=i * 7)
         if d.day <= 7 and i < 50:
             body += text(58 + i * 21, 396, d.strftime('%b'), 18, DIM)
     body = f'<defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="{CYAN}"/><stop offset="1" stop-color="{PURPLE}"/></linearGradient></defs>' + roll(54, 104, G['value'], 72, '#fff') + text(58, 146, 'contributions in the last year', 27, CYAN, SANS, 'start', 600) + body
-    panel('github', 1200, 424, f"{G['value']} GitHub contributions in the last year, by week", body, '.gb{transform-box:fill-box;transform-origin:bottom;animation:gb 9s cubic-bezier(.2,.8,.2,1) infinite}@keyframes gb{0%{transform:scaleY(.05)}14%,100%{transform:scaleY(1)}}', (CYAN, PURPLE))
+    panel('github-activity', 1200, 424, f"{G['value']} GitHub contributions in the last year, by week", body, '.gb{transform-box:fill-box;transform-origin:bottom;animation:gb 9s cubic-bezier(.2,.8,.2,1) infinite}@keyframes gb{0%{transform:scaleY(.05)}14%,100%{transform:scaleY(1)}}')
 
 def stack():
     rows = [('FastAPI', 'TinyLink', BLUE), ('OpenTelemetry', 'Barclays', ORANGE), ('Solidity', 'MedChain', PURPLE), ('Spring Boot', 'Eventra', GREEN), ('Flutter', 'ScanCart AI', CYAN), ('OpenCV', 'Glyphly', YELLOW), ('Llama', 'Guardian', RED)]
@@ -181,12 +180,13 @@ def stack():
     panel('stack', 1200, 560, 'Technologies and where I used them: ' + ', '.join(f'{a} in {b}' if b != 'Barclays' else f'{a} at {b}' for a, b, _ in rows), body, '.ln{stroke-dasharray:1;animation:ln 9s ease-in-out infinite}@keyframes ln{0%{stroke-dashoffset:1}22%,100%{stroke-dashoffset:0}}.pp{transform-box:fill-box;transform-origin:center;animation:pp 9s ease-out infinite}@keyframes pp{0%,17%{transform:scale(.94)}23%{transform:scale(1.07)}28%,100%{transform:scale(1)}}')
 
 def awards():
-    items = [('3x', 'ICPC', 'Regionalist', GREEN), ('3x', 'Gold Medalist', 'CSE, SSN', YELLOW), ('1st', 'Datathon', 'SSN, 2025', ORANGE), ('Semi', 'Flipkart GRiD 8.0', 'Semi-finalist, 2026', CYAN), ('Final', 'SAP Hackfest', 'Regional finalist, 2025', PURPLE)]
-    body = ''
-    for i, (big, a, b, c) in enumerate(items):
-        x = 40 + i * 226
-        body += f'<clipPath id="w{i}"><rect x="{x}" y="40" width="212" height="220" rx="20"/></clipPath><g class="fl" style="animation-delay:-{i*.9}s"><g clip-path="url(#w{i})"><rect x="{x}" y="40" width="212" height="220" fill="#fff" fill-opacity=".07"/><rect x="{x}" y="40" width="212" height="6" fill="{c}"/><rect class="sn" style="animation-delay:{i*.35}s" x="{x-130}" y="20" width="70" height="280" fill="#fff" fill-opacity=".16" transform="skewX(0)"/></g><rect x="{x}" y="40" width="212" height="220" rx="20" fill="none" stroke="{c}" stroke-opacity=".55" stroke-width="2"/>' + text(x + 22, 134, big, 64, c, SANS, 'start', 800) + text(x + 22, 190, a, 22.5, '#fff', SANS, 'start', 700) + text(x + 22, 222, b, 18, DIM) + '</g>'
-    panel('awards', 1200, 300, 'Awards: 3x ICPC Regionalist, 3x CSE Gold Medalist, Datathon winner, Flipkart GRiD 8.0 semi-finalist, SAP Hackfest regional finalist', body, '.fl{animation:fl 6s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-8px)}}.sn{animation:sn 6s ease-in-out infinite}@keyframes sn{0%,20%{transform:translateX(0) skewX(-18deg)}55%,100%{transform:translateX(480px) skewX(-18deg)}}', (YELLOW, GREEN))
+    s = ''
+    for x, c, title, sub, rows in [(0, GREEN, 'ICPC Regionalist', 'International Collegiate Programming Contest', ['Chennai 2026', 'Chennai 2025', 'Amritapuri 2025']),
+                                   (610, YELLOW, 'CSE Gold Medalist', 'SSN College of Engineering', ['Semester 3', 'Semester 4', 'Semester 5'])]:
+        s += f'<rect x="{x}" width="590" height="250" rx="14" fill="#12131d" stroke="#3b4261" stroke-width="2"/>' + text(x + 32, 112, '3x', 88, c, SANS, 'start', 800) + text(x + 152, 74, title, 40, '#fff', SANS, 'start', 700) + text(x + 153, 112, sub, 20, DIM)
+        for k, t in enumerate(rows):
+            s += f'<rect x="{x+32+k*178}" y="160" width="168" height="58" rx="8" fill="#24283b"/>' + text(x + 116 + k * 178, 197, t, 21, INK, SANS, 'middle', 600)
+    save('icpc-and-medals', f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 1204 254" role="img" aria-label="3x ICPC Regionalist and 3x CSE Gold Medalist">{s}</svg>''')
 
 def card(slug, name, tag, c, scene, css='', label=''):
     tags = ''.join(text(48, 236 + i * 42, t, 31, DIM) for i, t in enumerate(tag))
@@ -300,16 +300,23 @@ def eventra():
 
 # ================================================================ divider, footer
 def highlights():
-    D, s = '#12131d', ''
-    for x, c, big, l1, l2 in [(0, BLUE, 'President', 'NetSy, SSN', 'Networks and student research'), (610, ORANGE, 'Winner', 'SSN Datathon 2025', 'First place')]:
-        s += f'<rect x="{x}" width="590" height="214" rx="14" fill="{D}" stroke="#3b4261" stroke-width="2"/>' + text(x + 34, 92, big, 72, c, SANS, 'start', 800) + text(x + 36, 144, l1, 34, '#fff', SANS, 'start', 700) + text(x + 36, 184, l2, 28, INK)
-    rows = [('Deputy Lead, Competitive Programming', 'SSN Coding Club', BLUE), ('Semi-finalist', 'Flipkart GRiD 8.0, 2026', ORANGE),
-            ('Webmaster', 'Computer Society of India', BLUE), ('Regional finalist', 'SAP Hackfest 2025', ORANGE),
-            ('Event Head', 'Association of Computer Engineers', BLUE), ('Placement and Alumni Rep', 'IEEE Computational Intelligence Society', BLUE)]
-    for i, (t, o, c) in enumerate(rows):
-        x, y = 610 * (i % 2), 236 + 132 * (i // 2)
-        s += f'<rect x="{x}" y="{y}" width="590" height="110" rx="14" fill="{D}" stroke="#3b4261" stroke-width="2"/>' + text(x + 34, y + 50, t, 27, c, SANS, 'start', 700) + text(x + 34, y + 88, o, 26, INK)
-    save('highlights', f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 1204 616" role="img" aria-label="Leadership and hackathon results">{s}</svg>''')
+    box = lambda x, y, w, h: f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="#12131d" stroke="#3b4261" stroke-width="2"/>'
+    wrap = lambda h, label, s: f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 1204 {h+4}" role="img" aria-label="{label}">{s}</svg>'
+    def logo(n, x, y, z):
+        d = base64.b64encode(open(f'scripts/logos/{n}.jpg', 'rb').read()).decode()
+        return f'<clipPath id="k-{n}"><rect x="{x}" y="{y}" width="{z}" height="{z}" rx="12"/></clipPath><image href="data:image/jpeg;base64,{d}" x="{x}" y="{y}" width="{z}" height="{z}" clip-path="url(#k-{n})"/>'
+    s = ''
+    for i, (n, t, o, d) in enumerate([('netsy', 'President', 'NetSy, Networks and Student Research Chapter, SSN', 'July 2026'), ('coding-club', 'Deputy Lead, Competitive Programming', 'SSN Coding Club', 'July 2025'),
+                                      ('csi', 'Webmaster', 'Computer Society of India, SSN', 'August 2026'), ('ace', 'Event Head', 'Association of Computer Engineers, SSN', 'July 2026'),
+                                      ('ieee-cis', 'Student Placement and Alumni Representative', 'IEEE Computational Intelligence Society, SSN', 'July 2026')]):
+        y = i * 128
+        s += box(0, y, 1200, 114) + logo(n, 18, y + 16, 82) + text(126, y + 51, t, 32, BLUE, SANS, 'start', 700) + text(126, y + 88, o, 25, INK) + text(1168, y + 66, 'Since ' + d, 23, DIM, SANS, 'end')
+    save('roles', wrap(626, 'Leadership roles at SSN', s))
+    s = ''
+    for i, (big, t, o, c) in enumerate([('Winner', 'SSN Datathon', '2025', ORANGE), ('Semi-finalist', 'Flipkart GRiD 8.0', '2026', CYAN), ('Regional finalist', 'SAP Hackfest', '2025', PURPLE)]):
+        x = i * 406
+        s += box(x, 0, 388, 190) + text(x + 30, 72, big, 42, c, SANS, 'start', 800) + text(x + 31, 122, t, 31, '#fff', SANS, 'start', 600) + text(x + 31, 160, o, 26, INK)
+    save('hackathons', wrap(190, 'Hackathon results', s))
 
 def extras():
     save('divider', f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 30" role="presentation"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="600" y1="0" y2="0" spreadMethod="reflect"><stop stop-color="{BLUE}"/><stop offset=".35" stop-color="{CYAN}"/><stop offset=".7" stop-color="{PURPLE}"/><stop offset="1" stop-color="{RED}"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;1200 0" dur="6s" repeatCount="indefinite"/></linearGradient><linearGradient id="f" x1="0" x2="1"><stop stop-color="#000"/><stop offset=".25" stop-color="#fff"/><stop offset=".75" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="m"><rect width="1200" height="30" fill="url(#f)"/></mask></defs><rect y="13" width="1200" height="4" rx="2" fill="url(#g)" mask="url(#m)"/></svg>""")
@@ -327,16 +334,15 @@ def ratings():
     for i, (k, name, c) in enumerate([('leetcode', 'LeetCode', ORANGE), ('codeforces', 'Codeforces', CYAN), ('codechef', 'CodeChef', YELLOW), ('atcoder', 'AtCoder', '#73daca')]):
         x0, vals = i * 303, stats[k]['history']
         lo, hi = min(vals), max(vals)
-        pts = [(x0 + 24 + 236 * j / (len(vals) - 1), 292 - 84 * (v - lo) / ((hi - lo) or 1)) for j, v in enumerate(vals)]
+        pts = [(x0 + 24 + 236 * j / (len(vals) - 1), 292 - 74 * (v - lo) / ((hi - lo) or 1)) for j, v in enumerate(vals)]
         d = 'M' + ' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)
         ex, ey = pts[-1]
-        alt.append(f'{name} {stats[k]["value"]} {tier(k)}')
-        out += (f'<defs><linearGradient id="a{i}" x1="0" y1="0" x2="0" y2="1"><stop stop-color="{c}" stop-opacity=".45"/><stop offset="1" stop-color="{c}" stop-opacity="0"/></linearGradient><radialGradient id="b{i}" cx=".2" cy="0" r="1"><stop stop-color="{c}" stop-opacity=".2"/><stop offset="1" stop-color="{c}" stop-opacity="0"/></radialGradient></defs>'
-                f'<rect x="{x0+1}" y="1" width="289" height="318" rx="18" fill="#13141f"/><rect x="{x0+1}" y="1" width="289" height="318" rx="18" fill="url(#b{i})" stroke="{c}" stroke-opacity=".5" stroke-width="2"/>'
-                + text(x0 + 24, 46, name, 24, DIM) + roll(x0 + 22, 112, stats[k]['value'], 62, c, i * .4) + text(x0 + 24, 154, tier(k), 23, INK)
-                + f'<path d="{d} L{ex:.1f} 306 L{x0+24} 306 Z" fill="url(#a{i})"/><path class="l" pathLength="1" d="{d}" fill="none" stroke="{c}" stroke-width="4" stroke-linejoin="round"/>'
+        alt.append(f'{name} {stats[k]["value"]} {tier(k)}, {len(vals)} contests')
+        out += (f'<rect x="{x0+1}" y="1" width="289" height="318" rx="18" fill="#12131d" stroke="#3b4261" stroke-width="2"/>'
+                + text(x0 + 24, 46, name, 24, DIM) + roll(x0 + 22, 112, stats[k]['value'], 62, c, i * .4) + text(x0 + 24, 150, tier(k), 23, INK) + text(x0 + 24, 182, f'{len(vals)} contests', 21, DIM)
+                + f'<path d="{d} L{ex:.1f} 306 L{x0+24} 306 Z" fill="{c}" fill-opacity=".12"/><path class="l" pathLength="1" d="{d}" fill="none" stroke="{c}" stroke-width="4" stroke-linejoin="round"/>'
                 f'<circle class="e" cx="{ex:.1f}" cy="{ey:.1f}" r="6" fill="none" stroke="{c}" stroke-width="2"/><circle cx="{ex:.1f}" cy="{ey:.1f}" r="6" fill="#fff"/>')
-    save('rating-history', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Contest rating history: {", ".join(alt)}"><style>{css}</style>{out}</svg>')
+    save('contest-ratings', f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Contest rating history: {", ".join(alt)}"><style>{css}</style>{out}</svg>')
 
 for f in (header, ratings, leetcode, github, awards, barclays, tinylink, medchain, guardian, nexus, eventra, vitasync, glyphly, scancart, highlights, extras):
     f()
