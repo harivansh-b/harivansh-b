@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Harivansh B, software engineer. B.E. Computer Science, SSN, 2027. 3x ICPC Regionalist, LeetCode Guardian, Codeforces Specialist, CGPA 9.205 of 10." />
+<img src="./assets/header-card.svg" width="100%" alt="Harivansh B, software engineer. B.E. Computer Science, SSN, 2027. 3x ICPC Regionalist, LeetCode Guardian, Codeforces Specialist, CGPA 9.205 of 10." />
 
 **I build backends you can trace when something breaks.**
 
