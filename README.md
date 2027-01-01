@@ -22,7 +22,7 @@
 
 Hi, I'm Harivansh, a final-year Computer Science student at **SSN College of Engineering** in Chennai.
 
-I've solved <!--live:solved-->2,476<!--/live--> problems on LeetCode, Codeforces, AtCoder and CodeChef. That has taken me to **three ICPC regionals**, **<!--live:leetcode-tier-->Guardian<!--/live-->** on LeetCode and **<!--live:codeforces-tier-->Specialist<!--/live-->** on Codeforces, plus a <!--live:streak-->125<!--/live-->-day LeetCode streak. I also help lead competitive programming at the SSN Coding Club.
+I've solved <!--live:solved-->2,477<!--/live--> problems on LeetCode, Codeforces, AtCoder and CodeChef. That has taken me to **three ICPC regionals**, **<!--live:leetcode-tier-->Guardian<!--/live-->** on LeetCode and **<!--live:codeforces-tier-->Specialist<!--/live-->** on Codeforces, plus a <!--live:streak-->125<!--/live-->-day LeetCode streak. I also help lead competitive programming at the SSN Coding Club.
 
 Outside contests, I enjoy building software that is fast and reliable. I'm most at home in **backend and distributed systems**, and that's the kind of **software engineering role** I'm looking for when I graduate in 2027.
 
